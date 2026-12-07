@@ -1,123 +1,57 @@
 # IC Eight
 
-> IC Eight helps global technology teams find the gap between the value they intend to offer and the value users actually discover, starting with Japan.
+> IC Eight provides independent, hands-on evidence about what software and AI products actually demonstrate in use. When a decision depends on a product claim, IC Eight tests whether that claim holds up under defined conditions and documents what the evidence can and cannot establish.
 
-IC Eight works with technology teams entering, testing, or growing in the Japanese market. We examine how product value actually becomes visible through first use, positioning, product experience, trust signals, onboarding, content, and localization.
+IC Eight is a solo product evaluation practice for buyers, evaluators, due diligence teams, and product teams. It uses real products, records the relevant claims before testing, and keeps direct observations, user-perspective reactions, interpretation, and remaining uncertainty distinct. Its work is scoped to the decision or product question at hand.
 
-Teams may initially come to IC Eight because they suspect a localization, UX, onboarding, or Japan market-entry problem. We do not assume any of those is the root cause. We diagnose where intended value and discovered value diverge, what matters enough to change, and what can wait.
+## Who the work serves
 
-Japan is the starting market and diagnostic lens, not a predetermined explanation for the problem. An issue observed in Japan may be language-specific, market-specific, or structural to the product itself.
+- Buyers and evaluators use product-level evidence for vendor selection, procurement, competitive evaluation, and software acquisition due diligence. A Product Decision Review connects observed product behavior to a specific decision.
+- Product teams use Product Value Evaluation to see what their product actually proves from the outside, and Product Value Diagnosis when they need to determine what matters enough to change. Japan can be the starting market or diagnostic lens, but the observed issue may be specific to language, the market, or the product itself.
 
-## Core approach
+## Services
 
-IC Eight's core work is Product Value Discovery.
+### Product Decision Review
 
-Product Value Discovery is the overall approach, with two primary paths: Evaluation establishes what users can actually see; Diagnosis determines why the value is not landing and what should change next.
+A private, decision-oriented review of the claims that matter to a purchase, investment, procurement, or due diligence decision. It tests the real product, states what held up, where the evidence breaks down, what remains uncertain, and what those findings mean for the decision. The deliverables are a private Product Value Evaluation, an Executive Decision Brief, and a Decision Evidence Matrix.
 
-The central question is not whether a product has value in the abstract. It is whether the value the team believes it offers is the value users can actually see, understand, trust, and act on through the product experience.
+- [Product Decision Review](https://ic-eight.com/product-decision-review.html)
+- [For buyers and evaluators](https://ic-eight.com/buyer-evaluator.html)
 
-The diagnostic process typically asks:
+### Product Value Evaluation
 
-1. What is the product trying to sell?
-2. What should users discover?
-3. What do users actually see?
-4. Where do intended and discovered value diverge?
-5. What matters enough to change?
+An evidence-led evaluation that compares a product's public promise with controlled first use and a broader product audit. Published evaluations are independently selected examples; commissioned evaluations are private work for product teams. The evaluation includes evidence, judgment, and decision implications, while keeping its limits explicit.
 
-We do not start with a predetermined solution. Depending on the evidence, the relevant direction may involve positioning or targeting, product experience, trust and market expectations, or the content system.
+- [Product Value Evaluation](https://ic-eight.com/product-value-evaluation.html)
+- [Commissioned evaluation](https://ic-eight.com/commissioned-pve.html)
+- [Published evaluation library](https://ic-eight.com/product-value-evaluations.html)
 
-## Product Value Diagnosis
+### Product Value Diagnosis
 
-IC Eight offers focused diagnostic work at different levels of scope.
+Diagnostic work for product teams that need direction on what to change. A First-Use Value Audit examines the opening experience; a full Product Value Diagnosis follows the evidence across the product and surrounding surfaces, including positioning, trust, and content where relevant.
 
-A First-Use Value Audit examines whether the first-use experience demonstrates enough value to earn another use. It is intentionally bounded to first use.
+- [Product Value Diagnosis and First-Use Value Audit](https://ic-eight.com/product-value-diagnosis.html)
+- [For product teams](https://ic-eight.com/product-team.html)
+- [Chance AI diagnosis sample](https://ic-eight.com/chance-ai-sample.html)
 
-A Product Value Diagnosis follows the evidence more broadly across the product and adjacent surfaces to determine what value the product is actually proving, what the real problem is, what matters most, and what direction should be considered next.
+## Evidence method and limits
 
-Diagnosis is decision-oriented. Detailed observations and evidence support the judgment, but the goal is not to produce the longest possible list of findings.
+IC Eight establishes the product's claim before testing, uses the actual product through a defined first-use perspective, and then examines relevant capabilities beyond the opening session. It distinguishes what was observed from what was inferred and states which claims need further validation. A bounded evaluation is not a claim about every user or every possible workflow.
 
-## Product Value Evaluation
+For due diligence, IC Eight supplies product-level evidence within a wider review. It does not replace legal, security, financial, technical, or commercial diligence.
 
-Product Value Evaluation is the evidence-focused layer. It compares a product's public promise with what becomes visible in controlled first use and a broader product audit, while keeping observations, generated output, human judgment, and unknowns distinct.
+Japan-market experience, Japanese product UX, and localization are relevant when the question calls for them. The AI-Native Localization Framework is a specialized method for content-system problems, not the default explanation for a product-value gap.
 
-A Product Value Evaluation may be independently selected and published by IC Eight, or privately commissioned by a company. A commissioned evaluation reports what value is visible without providing strategic direction or implementation recommendations.
-
-Published Evaluations are independent examples of this method applied to real products. The full library is available at https://ic-eight.com/product-value-evaluations.html.
-
-## Sample diagnosis
-
-A published sample shows what a Product Value Diagnosis looks like in practice: a consumer AI app that believed its Japanese users were confused, when the underlying issue was that the product's most reliable capability was not the one placed at the center of the experience. The sample includes both a full First-Use Value Audit and a full Product Value Diagnosis, plus excerpts from the supporting evidence record and visual evidence.
-
-- [Chance AI: Product Value Diagnosis Sample](https://ic-eight.com/chance-ai-sample.html)
-
-## Where UX and localization fit
-
-UX and localization are diagnostic surfaces, not predetermined explanations.
-
-A team may believe Japanese wording is the problem when the deeper issue is positioning, product value, trust, or the experience itself. Conversely, the diagnosis may show that the underlying product value is clear and that value is being lost primarily in the language or content layer.
-
-When the content system is the relevant problem, IC Eight can apply its AI-Native Localization Framework.
-
-The hierarchy is:
-
-- AI-Native Localization Framework: the broad philosophy
-- Intent-Based Generation: the core method
-- Four-Layer Workflow: the operational model for putting it into practice
-
-The framework generates localized content from intent, product context, constraints, validation criteria, and human judgment rather than treating source sentences as fixed translation templates.
-
-Localization remains an important part of IC Eight's expertise, but it is not the default diagnosis for every Japan-market problem.
-
-## Main pages
+## Other pages
 
 - [Home](https://ic-eight.com/)
-- [Product Value Evaluation](https://ic-eight.com/product-value-evaluation.html)
-- [Commissioned Product Value Evaluation](https://ic-eight.com/commissioned-pve.html)
-- [Product Value Diagnosis](https://ic-eight.com/product-value-diagnosis.html)
 - [Method](https://ic-eight.com/services.html)
-- [Published Evaluations](https://ic-eight.com/product-value-evaluations.html)
+- [About](https://ic-eight.com/about.html)
 - [Insights](https://ic-eight.com/articles.html)
 - [FAQ](https://ic-eight.com/faq.html)
 - [Glossary](https://ic-eight.com/glossary.html)
-- [About](https://ic-eight.com/about.html)
 - [Contact](https://ic-eight.com/contact.html)
-
-## Key concepts
-
-- Product Value Discovery
-- Product Value Diagnosis
-- Intended value vs. discovered value
-- First-use value
-- Japan market entry
-- Product experience
-- Product positioning
-- Trust and market expectations
-- Japanese product UX
-- Localization
-- AI-Native Localization Framework
-- Intent-Based Generation
-- Four-Layer Workflow
-
-## Selected articles
-
-- [Japan Market Entry Now Happens Inside the Product](https://ic-eight.com/articles/japan-market-entry-product-language.html)
-- [Maybe It Was Never About Japan](https://ic-eight.com/articles/never-about-japan.html)
-- [Not Everything Needs to Become a Conversation](https://ic-eight.com/articles/nubank-conversational-ux.html)
-- [Ditch the Poetry](https://ic-eight.com/articles/japan-ux-mythology.html)
-- [AI Can Translate Discovery. It Cannot Localize Trust.](https://ic-eight.com/articles/ai-discovery-trust.html)
-- [What Makes People Come Back to an AI Feature](https://ic-eight.com/articles/ai-feature-retention.html)
-- [Who Says Japanese Users Need That?](https://ic-eight.com/articles/who-says-japanese-users-need-that.html)
-- [AI-Native Localization Framework and Intent-Based Generation: IC Eight's Definitions](https://ic-eight.com/articles/ai-native-localization-design-intent-based-generation.html)
-- [What AI Discovers Depends on What You Let It Observe](https://ic-eight.com/articles/what-ai-discovers-depends-on-what-you-let-it-observe.html)
-- [AI Can Discover More. But Can It Decide What to Kill?](https://ic-eight.com/articles/ai-can-discover-but-can-it-kill.html)
-
-## External profiles
-
-- [LinkedIn](https://www.linkedin.com/company/ic-eight/)
-- [X](https://x.com/HelloICEight)
 
 ## Contact
 
-If your team is entering or operating in Japan and needs to understand whether the real issue is product value, positioning, first use, trust, UX, localization, or another part of the experience, contact IC Eight:
-
-- [Contact IC Eight](https://ic-eight.com/contact.html)
+To discuss a product claim, a buying or diligence decision, or a product-team evaluation, [contact IC Eight](https://ic-eight.com/contact.html).
