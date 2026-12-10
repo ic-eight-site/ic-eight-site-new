@@ -122,9 +122,9 @@
     </div>
 
     <div class="field">
-      <label for="source">How did you find IC Eight?</label>
-      <select id="source" name="source" required>
-        <option value="" disabled selected>Select one</option>
+      <label for="source">How did you find IC Eight? (optional)</label>
+      <select id="source" name="source">
+        <option value="" selected>Select one (optional)</option>
         <option value="Google search">Google search</option>
         <option value="LinkedIn">LinkedIn</option>
         <option value="Product Hunt">Product Hunt</option>
@@ -148,7 +148,7 @@
 
     <div class="field">
       <label for="message">Message</label>
-      <textarea id="message" name="message" placeholder="Tell us about your product and what you're trying to do in Japan." required></textarea>
+      <textarea id="message" name="message" placeholder="Tell us about the product and the decision you're considering." required></textarea>
     </div>
 
     <button type="submit" class="btn-primary">Send →</button>
@@ -173,6 +173,7 @@
 <script>
   (() => {
     const savedPreflights = {
+      request: { product: null },
       napkin: { product: 'Napkin' },
       parseur: { product: 'Parseur' }
     };
@@ -183,8 +184,9 @@
     const message = document.querySelector('#message');
     const note = document.querySelector('#contact-prefill-note');
     service.value = 'Free Product Decision Preflight';
-    message.value = `Product Decision Preflight reference viewed: ${selected.product}\n\nProduct name:\n\nProduct URL:\n\nWhat made this product interesting to you? (optional):\n\nIs there a particular public claim or use case you want us to notice? (optional):\n\nOther context (optional):\n`;
-    note.textContent = `Request a free Product Decision Preflight for your product. The ${selected.product} example is included below for reference. Add the product name and URL; we will develop the verification questions in the preflight. Opening this form has not run an analysis.`;
+    const reference = selected.product ? `Product Decision Preflight example viewed: ${selected.product}\n\n` : '';
+    message.value = `${reference}Product name:\n\nProduct URL:\n\nWhat decision are you considering? (optional):\n\nIs there a particular public claim or use case you want us to notice? (optional):\n\nOther context (optional):\n`;
+    note.textContent = `Request a free one-page Product Decision Preflight for a product you're evaluating. ${selected.product ? `You came from the ${selected.product} example. ` : ''}Add the product name and URL; we will develop the verification plan from public information. Opening this form has not run an analysis.`;
     note.hidden = false;
   })();
 </script>
