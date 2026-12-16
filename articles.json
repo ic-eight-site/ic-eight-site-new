@@ -5,6 +5,30 @@
     "pveRoles": [
       "evaluation"
     ],
+    "title": "Better Stack Connected Incident Detection, Public Status, and Recovery",
+    "url": "/articles/better-stack-connected-incident-detection-public-status-recovery.html",
+    "description": "Better Stack connected a controlled API failure to regional incident evidence, a scoped public status page, recovery confirmation, and retained history. Public explanations remained manual under the tested defaults.",
+    "publishedAt": "2026-12-16T00:32:05Z",
+    "pve": {
+      "id": "pve-054",
+      "label": "Product Value Evaluation #054",
+      "order": 55,
+      "cards": [
+        {
+          "title": "Better Stack",
+          "finding": "Better Stack connected a controlled API failure to regional incident evidence, a scoped public status page, recovery confirmation, and retained history. Public explanations remained manual under the tested defaults.",
+          "url": "/articles/better-stack-connected-incident-detection-public-status-recovery.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Diagnosis & Priority",
+    "contentType": "pve",
+    "pveRoles": [
+      "evaluation"
+    ],
     "title": "Caring Village: Simple care coordination works, while cross-Village professional task visibility remains unverified",
     "url": "/articles/caring-village-simple-care-coordination-professional-task-visibility-unverified.html",
     "description": "Caring Village kept a clear family care request, ownership, result, and completion history together. Cross-Village professional task visibility, deadline handling, and measured time savings remain unverified.",
