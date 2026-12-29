@@ -1780,10 +1780,11 @@
   {
     "tag": "Content Systems",
     "contentType": "article",
-    "title": "AI-Native Localization Framework and Intent-Based Generation: IC Eight's Definitions",
+    "title": "AI-Native Localization Framework and Intent-Based Generation: An Archived Definition",
     "url": "/articles/ai-native-localization-design-intent-based-generation.html",
-    "description": "A retained definition, not a current service: IC Eight's early-2026 term for generating Japanese UX and content from intent rather than sentence-by-sentence translation. Superseded by Product Value Discovery.",
-    "publishedAt": "2026-07-01T12:00:00Z"
+    "description": "An archive of IC Eight’s early 2026 approach to generating Japanese product content from user intent, product context and constraints.",
+    "publishedAt": "2026-07-01T12:00:00Z",
+    "modifiedAt": "2026-12-29T19:56:49Z"
   },
   {
     "tag": "Value in Use",
