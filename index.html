@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="IC Eight evaluates the value products actually demonstrate in use, providing independent product evidence for buyers, evaluators, and product teams.">
+  <meta name="description" content="IC Eight independently tests software in real-world workflows to support purchasing decisions, product due diligence and product improvement.">
   <link rel="canonical" href="https://ic-eight.com/">
   <link rel="alternate" type="application/rss+xml" title="IC Eight Articles" href="https://ic-eight.com/rss.xml">
-  <meta property="og:title" content="IC Eight — Independent Product Evidence for Better Decisions">
-  <meta property="og:description" content="IC Eight evaluates the value products actually demonstrate in use, providing independent product evidence for buyers, evaluators, and product teams.">
+  <meta property="og:title" content="IC Eight | Independent Software Evaluation &amp; Product Due Diligence">
+  <meta property="og:description" content="IC Eight independently tests software in real-world workflows to support purchasing decisions, product due diligence and product improvement.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ic-eight.com/">
   <meta property="og:image" content="https://ic-eight.com/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IC Eight — Independent Product Evidence for Better Decisions">
-  <meta name="twitter:description" content="IC Eight evaluates the value products actually demonstrate in use, providing independent product evidence for buyers, evaluators, and product teams.">
+  <meta name="twitter:title" content="IC Eight | Independent Software Evaluation &amp; Product Due Diligence">
+  <meta name="twitter:description" content="IC Eight independently tests software in real-world workflows to support purchasing decisions, product due diligence and product improvement.">
   <meta name="twitter:image" content="https://ic-eight.com/og-image.jpg">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-QTS33LQ0MB"></script>
   <script>
@@ -23,7 +23,7 @@
     gtag('config', 'G-QTS33LQ0MB');
   </script>
   <link rel="me" href="https://x.com/HelloICEight">
-  <title>IC Eight — Independent Product Evidence for Better Decisions</title>
+  <title>IC Eight | Independent Software Evaluation &amp; Product Due Diligence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@
         "@id": "https://ic-eight.com/#org",
         "name": "IC Eight",
         "url": "https://ic-eight.com/",
-        "description": "IC Eight evaluates the value products actually demonstrate in use, providing independent product evidence for buyers, evaluators, and product teams."
+        "description": "IC Eight independently tests software in real-world workflows to support purchasing decisions, product due diligence and product improvement."
       },
       {
         "@type": "WebSite",
@@ -50,8 +50,8 @@
         "@type": "WebPage",
         "@id": "https://ic-eight.com/#home",
         "url": "https://ic-eight.com/",
-        "name": "IC Eight — Independent Product Evidence for Better Decisions",
-        "description": "IC Eight evaluates the value products actually demonstrate in use, providing independent product evidence for buyers, evaluators, and product teams.",
+        "name": "IC Eight | Independent Software Evaluation & Product Due Diligence",
+        "description": "IC Eight independently tests software in real-world workflows to support purchasing decisions, product due diligence and product improvement.",
         "isPartOf": { "@id": "https://ic-eight.com/#website" },
         "about": { "@id": "https://ic-eight.com/#org" }
       }
@@ -84,7 +84,7 @@
     a{color:inherit}
     ::selection{background:#cbd9ff;color:var(--navy)}
     .site-header{
-      min-height:92px;
+      min-height:76px;
       display:flex;
       align-items:center;
       padding:0 max(24px,calc((100vw - 1180px)/2));
@@ -109,12 +109,12 @@
       border-radius:50%;
       box-shadow:0 0 10px rgba(125,162,255,.75);
     }
-    main{min-height:calc(100vh - 92px)}
+    main{min-height:calc(100vh - 76px)}
     .entrance{
-      min-height:calc(100vh - 92px);
+      min-height:calc(100vh - 76px);
       display:flex;
       align-items:center;
-      padding:clamp(4.5rem,8vw,7rem) max(24px,calc((100vw - 1180px)/2));
+      padding:clamp(2.5rem,calc(28vh - 175px),7rem) max(24px,calc((100vw - 1180px)/2));
       background:
         radial-gradient(circle at 83% 26%,rgba(67,107,217,.2),transparent 30%),
         linear-gradient(135deg,#081122 0%,#0c1937 55%,#173467 100%);
@@ -131,6 +131,7 @@
     }
     .purpose{
       max-width:860px;
+      text-wrap:balance;
       color:#d9e3f7;
       font-size:clamp(1.15rem,2vw,1.5rem);
       line-height:1.42;
@@ -156,7 +157,7 @@
       display:flex;
       flex-direction:column;
       justify-content:flex-start;
-      gap:1.3rem;
+      gap:.8rem;
       padding:clamp(1.6rem,3vw,2.25rem);
       border:1px solid var(--line);
       border-radius:var(--radius);
@@ -188,6 +189,20 @@
       letter-spacing:.13em;
       text-transform:uppercase;
     }
+    .choice-detail{
+      color:#d9e3f7;
+      font-size:1rem;
+      line-height:1.48;
+      text-wrap:pretty;
+    }
+    .choice-title,.choice-side{text-wrap:balance}
+    @media(min-width:761px){
+      .choice{
+        display:grid;
+        grid-row:span 3;
+        grid-template-rows:subgrid;
+      }
+    }
     .prototype-note{
       position:fixed;
       right:18px;
@@ -203,19 +218,20 @@
     }
     @media(max-width:760px){
       .site-header{min-height:76px}
-      main,.entrance{min-height:calc(100vh - 76px)}
-      .entrance{align-items:flex-start;padding-top:clamp(3.5rem,12vw,5rem)}
-      .choices{grid-template-columns:1fr;margin-top:2.5rem}
-      .choice{min-height:156px}
-      h1{font-size:clamp(2.7rem,13vw,4.4rem)}
+      .entrance{align-items:flex-start;padding-block:clamp(1.8rem,7vw,3.5rem)}
+      .choices{grid-template-columns:1fr;margin-top:1.75rem}
+      .choice{min-height:156px;gap:.65rem}
+      h1{margin-top:1.5rem;font-size:clamp(2.25rem,10.7vw,4.4rem)}
+      .eyebrow{margin-bottom:.85rem;text-wrap:balance}
     }
     @media(max-width:420px){
       :root{--page:calc(100vw - 32px)}
       .site-header{padding-inline:16px}
-      .entrance{padding-inline:16px;padding-bottom:5rem}
+      .entrance{padding-inline:16px}
       .eyebrow{font-size:.69rem;letter-spacing:.1em}
       .purpose{font-size:1.05rem}
-      .choice{padding:1.35rem}
+      .choice{padding:1.2rem}
+      .choice-side{letter-spacing:.08em;font-size:.7rem}
       .prototype-note{right:10px;bottom:10px}
     }
     @media(prefers-reduced-motion:reduce){
@@ -274,16 +290,18 @@
     <section class="entrance" aria-labelledby="decision-heading">
       <div class="entrance-inner">
         <p class="eyebrow">Independent product evidence for better decisions.</p>
-        <p class="purpose">IC Eight evaluates the value products actually demonstrate in use.</p>
+        <p class="purpose">IC Eight tests what software actually delivers in use, helping buyers, investors and product teams make informed decisions.</p>
         <h1 id="decision-heading">What are you trying to decide?</h1>
         <div class="choices" aria-label="Choose your path">
           <a class="choice" href="buyer-evaluator.html">
-            <span class="choice-side">Buyer / evaluator</span>
+            <span class="choice-side">Buyers, Investors &amp; Evaluators</span>
             <span class="choice-title">Does this product deliver in use?</span>
+            <span class="choice-detail">Independent software evaluation for purchasing decisions and product due diligence.</span>
           </a>
           <a class="choice" href="product-team.html">
-            <span class="choice-side">Product team</span>
+            <span class="choice-side">Product Teams</span>
             <span class="choice-title">What needs to change?</span>
+            <span class="choice-detail">Independent product evaluation to identify where promised value breaks down in actual use.</span>
           </a>
         </div>
       </div>
