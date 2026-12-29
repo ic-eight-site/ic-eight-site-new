@@ -19,9 +19,18 @@
     gtag('js', new Date());
     gtag('config', 'G-QTS33LQ0MB');
   </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/navigation.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f8fc;color:#12213c;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}h1,h2,h3,p{margin:0}a{color:#214da9;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible,input:focus-visible{outline:3px solid #f38b47;outline-offset:5px}
-.wrap{width:min(1150px,90%);margin:auto}header,.hero,footer{background:#09162e;color:#fff}header .wrap,footer .wrap,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}header .wrap{padding:23px 0;border-bottom:1px solid #33415e}header a,footer a{color:#ecf3ff}header a{font-size:.9rem}.mark{font-size:1.13rem;letter-spacing:.05em;text-decoration:none;font-weight:770}.kicker{color:#2956b6;font-size:.72rem;text-transform:uppercase;letter-spacing:.128em;font-weight:700}.hero .kicker,footer .kicker{color:#a6c2ff}
+.wrap{width:min(1150px,90%);margin:auto}header,.hero,footer{background:#09162e;color:#fff}header .wrap,footer .wrap,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}header .wrap{padding:23px 0;border-bottom:1px solid #33415e}header a,footer a{color:#ecf3ff}header a{font-size:.9rem}
+/* Keep the sample's compact header and use the shared IC Eight wordmark. */
+header.site-header{position:static;transform:none;display:block;min-height:0;padding:0;border:0;background:#09162e;font-size:17px}
+header.site-header .nav-logo{font-size:.92em;white-space:nowrap;-webkit-font-smoothing:antialiased}
+header.site-header a:last-child{text-align:right;text-wrap:balance}
+.kicker{color:#2956b6;font-size:.72rem;text-transform:uppercase;letter-spacing:.128em;font-weight:700}.hero .kicker,footer .kicker{color:#a6c2ff}
 .hero{background:radial-gradient(ellipse at 90% 55%,#203d78,transparent 61%),#09162e}
 .grid{display:grid;grid-template-columns:1fr 1.09fr;align-items:center;gap:5%}.hero .grid{padding:clamp(48px,5.6vw,90px) 0}
 h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.037em;line-height:1.1;text-wrap:balance}
@@ -33,7 +42,7 @@ table{border-collapse:collapse;font-size:.92rem;width:100%;font-variant-numeric:
 section.wrap{padding:56px 0}.decision{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}.decision h2{margin-bottom:0}.decision p+p{margin-top:13px}.audit{background:white;border-top:1px solid #dae3ee;border-bottom:1px solid #dae3ee}.audit .wrap{padding:50px 0}.audit .grid{grid-template-columns:.98fr 1.02fr}.audit table{font-size:.91rem}.audit th,.audit td{padding:10px 7px;text-align:left}.audit .small{margin-top:12px}.empty{color:#944310;background:#fff4e5}.audit a{display:inline-block;margin-top:17px;font-size:.9rem}
 .pilot{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin-top:27px}.pilot div{border-top:2px solid #7594cc;padding:20px 0 0}.pilot h3{font-size:1.12rem;line-height:1.36;margin:0 0 8px}.pilot p{font-size:.95rem}.method{margin-top:32px;padding-top:18px;border-top:1px solid #cfdae9}footer .wrap{padding:42px 0 48px}footer p{max-width:680px}footer .cta{margin-top:0;white-space:nowrap}footer .small{margin-top:10px}
 @media(max-width:930px){.grid,.decision,.audit .grid,.pilot{grid-template-columns:1fr;gap:26px}.wrap{width:min(660px,90%)}section.wrap,.hero .grid,.audit .wrap{padding:37px 0}footer .wrap{display:block}footer .cta{margin-top:18px}.trial{padding:21px}.hero h1{max-width:17em}}
-@media(max-width:540px){body{font-size:16px}.wrap{width:91%}header a{font-size:.76rem}.mark{font-size:1rem}.trial{padding:16px}.trial h3{font-size:1.18rem}.line{gap:5px;flex-wrap:wrap}label,output{font-size:.78rem}td,th,.audit td,.audit th{padding:9px 4px;font-size:.81rem}td strong{padding:0 6px}.cta{font-size:.88rem;padding:12px 16px}h1{font-size:2.18rem}#note{min-height:0}.audit table{table-layout:fixed}.audit th{overflow-wrap:anywhere}}
+@media(max-width:540px){body{font-size:16px}.wrap{width:91%}header a{font-size:.76rem}.trial{padding:16px}.trial h3{font-size:1.18rem}.line{gap:5px;flex-wrap:wrap}label,output{font-size:.78rem}td,th,.audit td,.audit th{padding:9px 4px;font-size:.81rem}td strong{padding:0 6px}.cta{font-size:.88rem;padding:12px 16px}h1{font-size:2.18rem}#note{min-height:0}.audit table{table-layout:fixed}.audit th{overflow-wrap:anywhere}}
 .jump{display:inline-block;color:#d5e3ff;font-size:.88rem;margin:0 0 12px 18px}
 .wrap.matrix{border-top:1px solid #c8d6e9;padding-top:36px}
 .matrix h2{margin:0 0 22px}
@@ -61,7 +70,7 @@ section.wrap{padding:56px 0}.decision{display:grid;grid-template-columns:1fr 1fr
 @media print{*{print-color-adjust:exact}header,.hero,footer{background:#09162e}.cta,.jump{display:none}section,.trial,.audit,footer,.pilot,.matrix tr{break-inside:avoid}.wrap{width:96%}}
 </style></head>
 <body>
-<header><div class="wrap"><a class="mark" href="https://ic-eight.com/">IC EIGHT</a><a href="https://ic-eight.com/product-decision-review.html">Product Decision Review ↗</a></div></header>
+<header class="site-header"><div class="wrap"><a class="nav-logo" href="/" aria-label="IC Eight shared entrance">IC Eight</a><a href="https://ic-eight.com/product-decision-review.html">Product Decision Review ↗</a></div></header>
 <main>
 <div class="hero"><div class="wrap grid">
 <div><p class="kicker">Airparser &nbsp; / &nbsp; PDR sample</p>
