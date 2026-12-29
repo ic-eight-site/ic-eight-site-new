@@ -181,7 +181,13 @@ td:last-child { color:var(--accent); font-weight:500; } tr:last-child td { borde
 .review-paths .article-cta { padding:clamp(1.25rem,4vw,2rem); }
 .review-paths p { margin:0; }
 .review-paths p+p { margin-top:1.4rem; padding-top:1.4rem; border-top:1px solid #364663; }
-.review-paths a { display:block; margin-top:.35rem; font-weight:600; text-underline-offset:.2em; }
+.review-paths a { display:block; margin-top:.35rem; font-weight:600; text-underline-offset:.2em; text-wrap:pretty; }
+.review-paths .buyer-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:.55rem 1.75rem; margin-top:.35rem; }
+.review-paths .buyer-links a { margin:0; max-width:100%; text-wrap:balance; }
+@media (max-width:520px) {
+  .review-paths .buyer-links { flex-direction:column; align-items:flex-start; gap:.45rem; }
+  .review-paths p,.review-paths p > a { text-wrap:balance; }
+}
 .review-paths a:hover { color:var(--accent-bright); }
 .review-paths a:focus-visible { outline:2px solid #b9d1ff; outline-offset:4px; }
 .back-section.evaluation-links { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem 2rem; }
