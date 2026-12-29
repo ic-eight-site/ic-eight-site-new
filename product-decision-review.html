@@ -140,6 +140,23 @@
       pointer-events:none;
     }
     .hero-inner{width:var(--page);margin-inline:auto;position:relative;z-index:1}
+    .hero-intro{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.4rem}
+    .hero-sample{
+      display:inline-flex;
+      align-items:center;
+      gap:.65rem;
+      min-height:44px;
+      padding:.5rem 1rem;
+      border:1px solid rgba(154,183,247,.55);
+      border-radius:999px;
+      background:rgba(125,162,255,.12);
+      color:#fff;
+      font-size:.88rem;
+      font-weight:600;
+      text-decoration:none;
+    }
+    .hero-sample:hover{background:rgba(125,162,255,.25);border-color:#fff}
+    .hero-sample:focus-visible{outline:3px solid #9db7ff;outline-offset:4px}
     .eyebrow,.section-label{
       color:var(--blue-bright);
       font-size:.74rem;
@@ -398,7 +415,10 @@
   <main>
     <section class="hero" aria-labelledby="pdr-heading">
       <div class="hero-inner">
-        <p class="eyebrow">Product Decision Review</p>
+        <div class="hero-intro">
+          <p class="eyebrow">Product Decision Review</p>
+          <a class="hero-sample" href="/pdr-sample.html" title="Can a buyer count on fewer manual order checks?">Explore the Airparser sample <span aria-hidden="true">→</span></a>
+        </div>
         <h1 id="pdr-heading">What does the product prove — <em>and what does that mean for the decision?</em></h1>
         <p class="hero-copy">A private, decision-oriented evaluation for buyers, evaluators, procurement teams, and due diligence firms. IC Eight examines what the product actually demonstrates in use, then states what the evidence means for the decision in front of you.</p>
         <div class="actions">
