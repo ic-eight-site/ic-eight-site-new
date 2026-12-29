@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Parsio supplied enough detail to check a bill from the first export. Filtering the order list by product hid the unloading instructions, and the job table needed applicant IDs.">
+  <link rel="canonical" href="https://ic-eight.com/articles/parsio-spreadsheet-handoff.html">
+
+  <meta property="og:title" content="What Can a Colleague Do With a Parsio Export? — IC Eight">
+  <meta property="og:description" content="Parsio supplied enough detail to check a bill from the first export. Filtering the order list by product hid the unloading instructions, and the job table needed applicant IDs.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ic-eight.com/articles/parsio-spreadsheet-handoff.html">
+  <meta property="og:image" content="https://ic-eight.com/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Can a Colleague Do With a Parsio Export? — IC Eight">
+  <meta name="twitter:description" content="Parsio supplied enough detail to check a bill from the first export. Filtering the order list by product hid the unloading instructions, and the job table needed applicant IDs.">
+  <meta name="twitter:image" content="https://ic-eight.com/og-image.jpg">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QTS33LQ0MB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QTS33LQ0MB');
+  </script>
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="me" href="https://x.com/HelloICEight">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Can a Colleague Do With a Parsio Export?",
+  "description": "Parsio supplied enough detail to check a bill from the first export. Filtering the order list by product hid the unloading instructions, and the job table needed applicant IDs.",
+  "url": "https://ic-eight.com/articles/parsio-spreadsheet-handoff.html",
+  "datePublished": "2026-12-29T00:46:50Z",
+  "dateModified": "2026-12-29T00:46:50Z",
+  "author": {
+    "@type": "Organization",
+    "name": "IC Eight",
+    "url": "https://ic-eight.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "IC Eight",
+    "url": "https://ic-eight.com"
+  }
+}
+  </script>
+  <title>What Can a Colleague Do With a Parsio Export? — IC Eight</title>
+  <link rel="stylesheet" href="/navigation.css">
+  <script src="/navigation.js" defer></script>
+  <link rel="stylesheet" href="/images/document-extraction/reports.css">
+</head>
+<body>
+
+<nav class="site-header" aria-label="Primary navigation">
+  <a href="/" class="nav-logo" aria-label="IC Eight shared entrance">IC Eight</a>
+  <div class="primary-nav">
+    <details class="nav-menu" data-nav-menu="buyer">
+      <summary>Buyers &amp; Evaluators</summary>
+      <div class="nav-dropdown">
+        <a href="/buyer-evaluator.html" data-nav-path data-nav-section="buyer">Buyer / Evaluator Home</a>
+        <a href="/product-decision-review.html" data-nav-path data-nav-section="buyer">Product Decision Review</a>
+      </div>
+    </details>
+    <details class="nav-menu" data-nav-menu="product">
+      <summary>Product Teams</summary>
+      <div class="nav-dropdown">
+        <a href="/product-team.html" data-nav-path data-nav-section="product">Product Team Home</a>
+        <a href="/product-value-evaluation.html" data-nav-path data-nav-section="product">Evaluation</a>
+        <a href="/product-value-diagnosis.html" data-nav-path data-nav-section="product">Diagnosis</a>
+        <a href="/services.html" data-nav-path data-nav-section="product">Method</a>
+      </div>
+    </details>
+    <a class="nav-link" href="/product-value-evaluations.html" data-nav-path>PVE Library</a>
+    <a class="nav-link" href="/articles.html" data-nav-path>Insights</a>
+    <a class="nav-link" href="/about.html" data-nav-path>About</a>
+    <a class="nav-link" href="/contact.html" data-nav-path>Contact</a>
+  </div>
+  <details class="mobile-nav">
+    <summary>Menu</summary>
+    <div class="mobile-panel">
+      <p class="mobile-group">Buyers &amp; Evaluators</p>
+      <a href="/buyer-evaluator.html" data-nav-path data-nav-section="buyer">Buyer / Evaluator Home</a>
+      <a href="/product-decision-review.html" data-nav-path data-nav-section="buyer">Product Decision Review</a>
+      <p class="mobile-group">Product Teams</p>
+      <a href="/product-team.html" data-nav-path data-nav-section="product">Product Team Home</a>
+      <a href="/product-value-evaluation.html" data-nav-path data-nav-section="product">Evaluation</a>
+      <a href="/product-value-diagnosis.html" data-nav-path data-nav-section="product">Diagnosis</a>
+      <a href="/services.html" data-nav-path data-nav-section="product">Method</a>
+      <div class="mobile-divider"></div>
+      <a href="/product-value-evaluations.html" data-nav-path>PVE Library</a>
+      <a href="/articles.html" data-nav-path>Insights</a>
+      <a href="/about.html" data-nav-path>About</a>
+      <a href="/contact.html" data-nav-path>Contact</a>
+    </div>
+  </details>
+</nav>
+
+<div class="article-header">
+  <p class="article-label">Value in Use</p>
+  <h1>What Can a Colleague Do With a Parsio Export?</h1>
+  <p class="article-meta">Product Value Evaluation #056 · Published December 28, 2026 · Evaluated December 28, 2026</p>
+  <p class="article-series-context">This evaluation is part of IC Eight&rsquo;s <a href="/product-value-evaluation.html">Product Value Evaluation method</a>: a controlled examination of what a real product actually proves in use.</p>
+  <p class="article-series-context"><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">Compare all five tools on the same paperwork →</a></p>
+</div>
+<div class="divider"></div>
+<article class="article-body documents parsio">
+
+<p>Where should the driver unload 48 rack clips? In our test of <a href="https://parsio.io/">Parsio</a>, the spreadsheet row for the clips gave us the right depot and the requested delivery date. The instruction to use receiving bay B was one row up, on a line with no product, quantity or date.</p>
+<p>Further down the file, the same 48 clips appeared again. Here too, the row with no goods on it carried the most useful information. The customer had sent a second copy in case the first attachment had gone missing. Anyone preparing the order needed to count those 48 clips once.</p>
+<p><strong>How much of the spreadsheet could Parsio prepare for us?</strong> The answer depended on which facts the next colleague needed to see together. On an invoice, Parsio gave us enough detail to check the arithmetic down to the price of a desk mat. With résumés, the choice of export determined whether a colleague could tell who had held each job.</p>
+<h2 id="summary">Key Findings</h2>
+<table class="summary t0" aria-label="Key findings by role">
+<thead>
+<tr>
+<th scope="col">Role</th>
+<th scope="col">Work Parsio took over</th>
+<th scope="col">What the team still had to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<th scope="row">Accounting clerk</th>
+<td data-label="Work Parsio took over">Captured two complete line items automatically on the first invoice. One revised setup covered four layouts.</td>
+<td data-label="What the team still had to do">Check what the supplier’s wording means before relying on the payment status field.</td>
+</tr>
+<tr>
+<th scope="row">Order coordinator</th>
+<td data-label="Work Parsio took over">Extracted quantities, dates and requests from five emails and three attachments into eight rows.</td>
+<td data-label="What the team still had to do">Match the rows to four cases, recognize a repeat attachment and hold one order for clarification.</td>
+</tr>
+<tr>
+<th scope="row">Recruiting coordinator</th>
+<td data-label="Work Parsio took over">Kept employers, roles, start dates and duties together across six jobs.</td>
+<td data-label="What the team still had to do">Carry the applicant ID onto each job row and check one blank end date against the résumé.</td>
+</tr>
+</tbody></table>
+<h2 id="setup">Evaluation setup</h2>
+<p>Parsio says its <a href="https://parsio.io/gpt-parser/">GPT parser</a> can follow English instructions to extract data from invoices, résumés and free-form emails without a template for each layout. Its <a href="https://parsio.io/email-parser/">email processing page</a> describes support for message bodies, attachments and repeating items. We wanted to know how much of that information the next colleague could use without opening the originals and entering it again.</p>
+<p>We chose three roles for a comparison of document extraction tools using a common set of synthetic English materials. Each role called for a different kind of spreadsheet. An accounting clerk needed a register of incoming documents from different suppliers. An order coordinator needed a colleague to see which customers were waiting for an answer and which orders could proceed. A recruiting coordinator needed to turn each applicant’s work history into jobs a colleague could sort individually.</p>
+<p>We simulated each role with its own empty mailbox in Parsio’s Sandbox and used the GPT-powered parser throughout. On the first pass we used the on-screen controls and the working knowledge of each role, without writing custom parsing code or consulting documentation. We saved the original exports. Later we checked the records against the sources and tried other export formats for recruiting. The excerpts below reproduce selected columns from Parsio’s CSV files, including empty cells.</p>
+<h2 id="accounting">Accounting — Could we check the invoice from the spreadsheet?</h2>
+<p>We started with two purchases, shipping and tax on a single invoice. Would Parsio’s first export show how the supplier arrived at $339? Before we had named a single field, Parsio had written its own instructions for reading the document. They included a table of items with a description, quantity, unit price and amount. We opened the result and then requested a CSV with all the mailbox fields.</p>
+<p class="caption"><strong>First invoice · Two excerpts from the same CSV row</strong></p>
+<table class="raw t1" aria-label="Invoice · Item one">
+<thead>
+<tr>
+<th scope="col">line_<wbr>items.<wbr>0.<wbr>description</th>
+<th scope="col">line_<wbr>items.<wbr>0.<wbr>quantity</th>
+<th scope="col">line_<wbr>items.<wbr>0.<wbr>unit_<wbr>price</th>
+<th scope="col">line_<wbr>items.<wbr>0.<wbr>amount</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="line_items.0.description">Desk organizers</td>
+<td data-label="line_items.0.quantity">8</td>
+<td data-label="line_items.0.unit_price">$22.50</td>
+<td data-label="line_items.0.amount">$180.00</td>
+</tr>
+</tbody></table>
+<table class="raw t2" aria-label="Invoice · Item two">
+<thead>
+<tr>
+<th scope="col">line_<wbr>items.<wbr>1.<wbr>description</th>
+<th scope="col">line_<wbr>items.<wbr>1.<wbr>quantity</th>
+<th scope="col">line_<wbr>items.<wbr>1.<wbr>unit_<wbr>price</th>
+<th scope="col">line_<wbr>items.<wbr>1.<wbr>amount</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="line_items.1.description">Felt desk mats</td>
+<td data-label="line_items.1.quantity">4</td>
+<td data-label="line_items.1.unit_price">$30.00</td>
+<td data-label="line_items.1.amount">$120.00</td>
+</tr>
+</tbody></table>
+<p>The clerk could pass those figures to someone checking the bill. Eight desk organizers at $22.50 account for $180. Four mats at $30 bring the merchandise to $300. The same row gives the reviewer the $300 subtotal, $15 shipping charge and $24 sales tax needed to reach $339. That entire check fits within the export. A clerk entering only the invoice total by hand would have left the reviewer to look up the breakdown.</p>
+<p class="caption"><strong>First invoice · Selected document fields</strong></p>
+<table class="raw t3" aria-label="Invoice · Payment status">
+<thead>
+<tr>
+<th scope="col">invoice_<wbr>number</th>
+<th scope="col">due_<wbr>date</th>
+<th scope="col">invoice_<wbr>total</th>
+<th scope="col">payment_<wbr>status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="invoice_number">CG-260801</td>
+<td data-label="due_date">Sep 04, 2026</td>
+<td data-label="invoice_total">$339.00</td>
+<td data-label="payment_status">NOT FOR PAYMENT</td>
+</tr>
+</tbody></table>
+<p>The final cell gave us a reason to open the invoice. Its footer read “SYNTHETIC SAMPLE / NOT FOR PAYMENT.” Parsio had picked up the warning we’d put on the test document. The words were there on the page, but they told us nothing about whether anyone had paid the bill. We would check what a supplier actually uses to indicate payment before putting that column to work.</p>
+<p>Next we asked whether the clerk could keep a common set of columns as suppliers changed. We revised the instructions once on that first invoice and processed it again. Then we used the same setup for a print invoice, a sales receipt and a packaging invoice. We varied the labels for deadlines and deductions and included a paid purchase to see how far the same columns would take us. The print supplier called its deadline “PAYMENT DUE.” The packaging supplier used “PAY BY.” The receipt recorded a purchase date and an amount already paid.</p>
+<p>All four documents appeared in the same set of columns, one row apiece. The original invoice counts once in those four. For a clerk bringing another supplier into the register, the useful result was being able to keep taking in documents without stopping to build a new layout for each one. The detailed item breakdown above came from the initial run on the first invoice alone.</p>
+<p>We could see all four rows in Parsio when we finished the accounting task, but we were still waiting for the CSV. While working in the next mailbox, we found both accounting exports in the notifications and downloaded them there.</p>
+<p>For the first bill, Parsio supplied the quantities and prices. The clerk could go straight to checking the arithmetic. Deciding whether the bill had been paid still required evidence of payment. The new task was to check what Parsio had treated as evidence before anyone relied on <strong>payment_status</strong>.</p>
+<h2 id="orders">Order intake — Which rows belong to the same request?</h2>
+<p>We wrote two inquiries to see whether a colleague could tell what to send each buyer. One asked for a quote on 36 display stands and gave a delivery deadline. The other left the quantity and date open. Parsio generated the extraction instructions from the first message. We used that setup for the next inquiry and the purchase orders that followed. One particularly useful column was called <strong>sender_request</strong>.</p>
+<p class="caption"><strong>Order mailbox · First two data rows</strong></p>
+<table class="raw t4" aria-label="Orders · Inquiries">
+<thead>
+<tr>
+<th scope="col">requested_<wbr>product</th>
+<th scope="col">quantity</th>
+<th scope="col">requested_<wbr>delivery_<wbr>date</th>
+<th scope="col">sender_<wbr>request</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="requested_product">display stands</td>
+<td data-label="quantity">36</td>
+<td data-label="requested_delivery_date">February 17, 2027</td>
+<td data-label="sender_request">Quote for 36 display stands and confirm whether delivery by the requested date is possible</td>
+</tr>
+<tr>
+<td data-label="requested_product">tray dividers</td>
+<td data-label="quantity"></td>
+<td data-label="requested_delivery_date"></td>
+<td data-label="sender_request">Asks whether tray dividers are available and requests the available sizes.</td>
+</tr>
+</tbody></table>
+<p>A colleague could tell what to check before replying. The first customer needed a price and confirmation that the team could meet the date. The second needed sizes. We checked the source of the two blanks. The customer was still working out quantities and timing, so we marked the inquiry for a reply about sizes first.</p>
+<p>The next three emails each carried a PDF. For the North depot, we put the unloading bay in the message and the packing instructions in the attachment. We then sent the same PDF again to see whether a colleague could recover all the instructions and count the order just once. Parsio produced a row for each body and another for each attachment. Here are the remaining six rows in their original order.</p>
+<p class="caption"><strong>Order mailbox · Data rows three through eight</strong></p>
+<table class="raw t5" aria-label="Orders · Emails and attachments">
+<thead>
+<tr>
+<th scope="col">delivery_<wbr>location</th>
+<th scope="col">quantity</th>
+<th scope="col">requested_<wbr>delivery_<wbr>date</th>
+<th scope="col">requested_<wbr>product</th>
+<th scope="col">created_<wbr>at</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="delivery_location">North depot, receiving bay B</td>
+<td data-label="quantity"></td>
+<td data-label="requested_delivery_date"></td>
+<td data-label="requested_product"></td>
+<td data-label="created_at">2026-12-28 03:25:14</td>
+</tr>
+<tr>
+<td data-label="delivery_location">North depot</td>
+<td data-label="quantity">48</td>
+<td data-label="requested_delivery_date">2027-02-10</td>
+<td data-label="requested_product">Rack clips</td>
+<td data-label="created_at">2026-12-28 03:25:14</td>
+</tr>
+<tr>
+<td data-label="delivery_location">East depot</td>
+<td data-label="quantity">60</td>
+<td data-label="requested_delivery_date"></td>
+<td data-label="requested_product">cable guides</td>
+<td data-label="created_at">2026-12-28 03:25:44</td>
+</tr>
+<tr>
+<td data-label="delivery_location">East depot</td>
+<td data-label="quantity">90</td>
+<td data-label="requested_delivery_date">2027-02-24</td>
+<td data-label="requested_product">Cable guides</td>
+<td data-label="created_at">2026-12-28 03:25:45</td>
+</tr>
+<tr>
+<td data-label="delivery_location">North depot, receiving bay B</td>
+<td data-label="quantity"></td>
+<td data-label="requested_delivery_date"></td>
+<td data-label="requested_product"></td>
+<td data-label="created_at">2026-12-28 03:26:12</td>
+</tr>
+<tr>
+<td data-label="delivery_location">North depot</td>
+<td data-label="quantity">48</td>
+<td data-label="requested_delivery_date">2027-02-10</td>
+<td data-label="requested_product">Rack clips</td>
+<td data-label="created_at">2026-12-28 03:26:12</td>
+</tr>
+</tbody></table>
+<p>The two rack clip rows gave us the quantity and date. Neither told the driver where to unload at the North depot. Filtering the spreadsheet for “Rack clips” would hide both rows that mentioned bay B. Here is what the <strong>sender_request</strong> column said on those two rows.</p>
+<p class="caption"><strong>Order mailbox · The two messages that mentioned bay B</strong></p>
+<table class="raw t6" aria-label="Orders · Receiving instructions">
+<thead>
+<tr>
+<th scope="col">delivery_<wbr>location</th>
+<th scope="col">sender_<wbr>request</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="delivery_location">North depot, receiving bay B</td>
+<td data-label="sender_request">Please process the attached PO-7014</td>
+</tr>
+<tr>
+<td data-label="delivery_location">North depot, receiving bay B</td>
+<td data-label="sender_request">Sending the same order again because the attachment may have been lost; this is a copy of PO-7014, not an additional order.</td>
+</tr>
+</tbody></table>
+<p>The order number tied the two messages together. We checked the attachment against the messages and recorded one instruction to prepare 48 clips for PO-7014, with delivery to receiving bay B. We took the packing slip and packaging requirements from the PDF.</p>
+<p>For the East depot, we deliberately gave the same order two quantities. We left the choice open to see whether a colleague could trace each number to its source and hold the order for clarification.</p>
+<figure id="po-7826"><picture><source media="screen and (max-width: 660px)" srcset="/images/document-extraction/po-7826-mobile.png"><img src="/images/document-extraction/po-7826.png" alt="Test order PO-7826. The email requests 60 cable guides and the attached purchase order lists 90."></picture><figcaption>Test order PO-7826. We highlighted the quantities in the email text and the original PDF.</figcaption></figure>
+<p>Could we have paired each email with its attachment using the creation time? Both North depot pairs had matching timestamps. On the East depot order, the email and PDF rows were one second apart. Neither row included the order number. We went back to the email and the PDF and found PO-7826 on both.</p>
+<p>Parsio had correctly extracted 60 from the email and 90 from the PDF. We kept both quantities in separate columns in our own case sheet and left the order on hold. A colleague could now ask which quantity to use and explain exactly why the question had come up.</p>
+<p>Parsio spared us the work of copying the product names and the quantities it found. The coordinator still had to ask the buyer which quantity to ship. The extra job for the coordinator was to recover the connection between a message and its attachment after export. We turned eight rows into four cases, adding the source references and next steps ourselves. We had given Parsio no rules for identifying duplicate orders or resolving conflicting quantities.</p>
+<p>During the audit we saw <strong>Parent ID</strong> and <strong>Parent data</strong> among the available fields in the accounting mailbox. We didn’t test them on orders. We’d try those fields first to see whether they make matching attachments easier. Even with a link between each email and its PDF, the coordinator would still have to recognize that two separate emails referred to the same order.</p>
+<h2 id="recruiting">Recruiting — Six jobs, two applicants and a choice of export</h2>
+<p>We listed the current job first on one résumé. On the second, we wrote the work history in prose, starting with the earliest support job and ending with “My work today.” Could a recruiter still tell which duties and dates went with each employer? We uploaded the first résumé, let Parsio generate the instructions and used them unchanged for the second. Both records showed <strong>Array (3 items)</strong> on screen.</p>
+<p>The all-fields CSV showed what those counts meant. Each applicant occupied one row. Each job had its own numbered group of columns.</p>
+<p class="caption"><strong>All fields · Job titles in the two applicant rows</strong></p>
+<table class="raw t7" aria-label="Applicants · Job titles">
+<thead>
+<tr>
+<th scope="col">candidate_<wbr>id</th>
+<th scope="col">experience.<wbr>0.<wbr>job_<wbr>title</th>
+<th scope="col">experience.<wbr>1.<wbr>job_<wbr>title</th>
+<th scope="col">experience.<wbr>2.<wbr>job_<wbr>title</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="candidate_id">CV-413</td>
+<td data-label="experience.0.job_title">Inventory Analyst</td>
+<td data-label="experience.1.job_title">Stock Coordinator</td>
+<td data-label="experience.2.job_title">Warehouse Assistant</td>
+</tr>
+<tr>
+<td data-label="candidate_id">CV-682</td>
+<td data-label="experience.0.job_title">Support Associate</td>
+<td data-label="experience.1.job_title">Customer Success Specialist</td>
+<td data-label="experience.2.job_title">Support Operations Lead</td>
+</tr>
+</tbody></table>
+<p>Parsio had preserved the order in which each applicant described their jobs. The current role occupied the first group for one applicant and the last for the other. A colleague looking for everyone’s current title would have to read across the row.</p>
+<p>During the audit we chose <strong>experience</strong> as the source table for a separate CSV. That gave us all six jobs as individual rows.</p>
+<p class="caption"><strong>Experience CSV · Four of the five columns</strong></p>
+<table class="raw t8" aria-label="Experience · Jobs">
+<thead>
+<tr>
+<th scope="col">employer</th>
+<th scope="col">end_<wbr>date</th>
+<th scope="col">job_<wbr>title</th>
+<th scope="col">start_<wbr>date</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="employer">Portgrid Goods</td>
+<td data-label="end_date">Present</td>
+<td data-label="job_title">Inventory Analyst</td>
+<td data-label="start_date">Mar 2024</td>
+</tr>
+<tr>
+<td data-label="employer">Flintbox Works</td>
+<td data-label="end_date">Feb 2024</td>
+<td data-label="job_title">Stock Coordinator</td>
+<td data-label="start_date">Jul 2021</td>
+</tr>
+<tr>
+<td data-label="employer">Leafrail Supply</td>
+<td data-label="end_date">Jun 2021</td>
+<td data-label="job_title">Warehouse Assistant</td>
+<td data-label="start_date">Jan 2020</td>
+</tr>
+<tr>
+<td data-label="employer">Cloudfern Tools</td>
+<td data-label="end_date">December 2021</td>
+<td data-label="job_title">Support Associate</td>
+<td data-label="start_date">September 2019</td>
+</tr>
+<tr>
+<td data-label="employer">Willowdock Labs</td>
+<td data-label="end_date">April 2024</td>
+<td data-label="job_title">Customer Success Specialist</td>
+<td data-label="start_date">January 2022</td>
+</tr>
+<tr>
+<td data-label="employer">Quillframe Systems</td>
+<td data-label="end_date"></td>
+<td data-label="job_title">Support Operations Lead</td>
+<td data-label="start_date">May 2024</td>
+</tr>
+</tbody></table>
+<p>The remaining column held duties and achievements. We compared all five fields for each of the six jobs across the two CSV exports, the Excel workbook and the JSON file. The values matched.</p>
+<p>For the résumé written in prose, answering questions in Zendesk stayed with the support associate job, onboarding workshops with the customer success role and reporting in Looker Studio with the operations lead. The coordinator could reuse those associations without breaking the paragraphs into separate jobs by hand.</p>
+<p>The job table gave us a single employer column to sort on. But which applicant had worked there? The experience CSV contained no applicant ID. We checked the Excel workbook too. The IDs were on the <strong>Fields</strong> sheet, and the <strong>experience</strong> sheet had the same five columns as the job CSV. Sorting the jobs would break up the groups of three that reflected the original résumés.</p>
+<p>We used the JSON export to prepare the job sheet for our colleague. It kept each set of three jobs under the applicant’s ID. We copied that ID onto each job as we made the six rows. A team working entirely in spreadsheets could get the same information from the numbered columns in the all-fields CSV. It would need a way to turn those groups into rows while repeating the ID.</p>
+<p>One blank survived every format. A filter for “Present” in the end date column would have found only the inventory analyst. The operations lead’s end date was empty. We checked the “My work today” section of the résumé and confirmed that the applicant had held the position since May 2024. We entered “Present” on our job sheet.</p>
+<p>For the separate applicant sheet, we kept education and picked out the three named tools, Zendesk, HubSpot and Looker Studio, from a field that also included activities such as onboarding workshops. The first résumé needed only rearranging. The second needed us to go back to the text.</p>
+<p>Parsio had already separated six jobs and paired each employer with the work done there. A recruiter still had to decide which jobs were current. Preparing a sortable list introduced a different task. We had to carry an identifier from each applicant onto every job before anyone could rearrange the rows safely.</p>
+<h2 id="fit">Who benefits most?</h2>
+<p>We would start with an accounting team that regularly enters purchases from suppliers whose invoices look different. The clerk could hand a colleague the components of a total on the very first invoice. The team also had a reason to invest in refining its instructions once, since it could carry those instructions from supplier to supplier.</p>
+<p>For an order desk, the immediate benefit is knowing how to reply. The coordinator can scan what customers want and reuse the details in a reply or case sheet. Before the warehouse acts, the coordinator still has to reconcile the sources.</p>
+<p>In recruiting, the deciding factor is whether the team needs a row per applicant or a table of jobs across applicants. For a team that can already turn nested JSON into rows, adding the ID during that step avoids asking a coordinator to match six jobs back to two résumés by hand.</p>
+<h2 id="implications">Implications and verdict</h2>
+<p><strong>We would use Parsio for supplier document entry and initial order review. We would adopt it for a shared job history once the team has a repeatable way to retain the applicant ID.</strong> To judge what the team gains, follow the records through the first sort or filter. The first invoice kept its figures together. We could preserve the applicant link by repeating an ID as we built each job row. Filtering for rack clips would hide the unloading bay. Someone preparing the order would need to bring those instructions back together with the goods.</p>
+<p>For accounting, take invoices from different suppliers through the same setup and ask a colleague to reconcile the items and charges to the total. For orders, include both a resent copy and a disagreement between body and attachment. Check whether the colleague can explain which order to prepare once and which to hold. For recruiting, give the colleague just the sorted job sheet and ask who held each position and which jobs are current. Those are the checks we would use before deciding how much of the work to delegate.</p>
+<h2 id="limits">Evidence and limits</h2>
+<p>IC Eight ran the evaluation on December 28, 2026, in Chrome on a Mac using Parsio’s English interface, the Sandbox plan and the GPT-powered parser. One AI tester worked through the three roles in sequence, carrying familiarity with mailbox creation and export notifications into later tasks. We checked the saved outputs against the originals and examined alternative exports separately. The case, applicant and job sheets described here were prepared for the evaluation. No live customer order or hiring decision was involved.</p>
+<p>The Sandbox credits ran out after two résumés. We had designed a third résumé to see whether the duties of a weekend teaching job would stay separate from those of a full-time design job held at the same time. We never submitted that résumé.</p>
+<p>We did not run the separate template-based email test or measure staff time against manual entry. Our findings describe the work we could reuse and the checks that remained.</p>
+<div class="related"><h2>More from the same test</h2>
+<p><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">We Gave Five AI Document Extraction Tools the Same Paperwork. What Work Disappeared?</a></p>
+<div><a href="/articles/parseur-building-a-spreadsheet.html">Parseur</a> <a href="/articles/airparser-spreadsheet-handoff.html">Airparser</a> <a href="/articles/docupipe-spreadsheet-handoff.html">DocuPipe</a> <a href="/articles/trail-nanonets-spreadsheet-handoff.html">Trail</a></div></div>
+<div class="article-cta">
+    <div class="article-cta-rule"></div>
+    <p>Finding the gap is only half the work. The other half is deciding what to do about it.</p>
+    <p><a href="/product-value-evaluations.html">Explore the Product Value Evaluation Experiments &rarr;</a></p>
+    <p>Need the same evidence for your product? <a href="/commissioned-pve.html">Commission a private Product Value Evaluation &rarr;</a></p>
+  </div>
+</article>
+
+<section class="back-section">
+  <a href="/articles.html" class="back-link">← Back to Articles</a>
+</section>
+
+<footer>
+  <span>© IC Eight</span>
+  <div class="footer-links">
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="https://www.linkedin.com/company/ic-eight/" aria-label="LinkedIn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+    <a href="https://x.com/HelloICEight" aria-label="X">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>

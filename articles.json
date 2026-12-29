@@ -1,6 +1,138 @@
 [
   {
     "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
+      "comparison",
+      "cross-pve-synthesis"
+    ],
+    "title": "We Gave Five AI Document Extraction Tools the Same Paperwork. What Work Disappeared?",
+    "url": "/articles/five-ai-document-extraction-tools-same-paperwork.html",
+    "description": "An email asked for 60 cable guides. The attached order said 90. We tested what a colleague could do with spreadsheets from Parseur, Parsio, Airparser, DocuPipe and Trail across orders, accounting and recruiting.",
+    "publishedAt": "2026-12-29T00:46:50Z"
+  },
+  {
+    "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
+      "evaluation"
+    ],
+    "title": "Can a Colleague Act on a Spreadsheet from Trail (formerly Nanonets)?",
+    "url": "/articles/trail-nanonets-spreadsheet-handoff.html",
+    "description": "Trail’s Nano advised arranging an order on the first pass. Asked to compare the email and attachment, it identified the conflicting quantities and explained why the buyer needed to confirm.",
+    "publishedAt": "2026-12-29T00:46:50Z",
+    "pve": {
+      "id": "pve-059",
+      "label": "Product Value Evaluation #059",
+      "order": 60,
+      "cards": [
+        {
+          "title": "Trail (formerly Nanonets)",
+          "finding": "Trail’s Nano advised arranging an order on the first pass. Asked to compare the email and attachment, it identified the conflicting quantities and explained why the buyer needed to confirm.",
+          "url": "/articles/trail-nanonets-spreadsheet-handoff.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
+      "evaluation"
+    ],
+    "title": "What Can a Colleague Do With a DocuPipe Export?",
+    "url": "/articles/docupipe-spreadsheet-handoff.html",
+    "description": "DocuPipe preserved nine job records and the figures behind four supplier totals. Tracing a disputed order quantity took three sheets, and two supplier names needed correction.",
+    "publishedAt": "2026-12-29T00:46:50Z",
+    "pve": {
+      "id": "pve-058",
+      "label": "Product Value Evaluation #058",
+      "order": 59,
+      "cards": [
+        {
+          "title": "DocuPipe",
+          "finding": "DocuPipe preserved nine job records and the figures behind four supplier totals. Tracing a disputed order quantity took three sheets, and two supplier names needed correction.",
+          "url": "/articles/docupipe-spreadsheet-handoff.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
+      "evaluation"
+    ],
+    "title": "What Can a Colleague Do With an Airparser Export?",
+    "url": "/articles/airparser-spreadsheet-handoff.html",
+    "description": "Airparser identified three current jobs. Two missing order quantities returned on a repeat run, leaving open whether Human Review would catch a real omission.",
+    "publishedAt": "2026-12-29T00:46:50Z",
+    "pve": {
+      "id": "pve-057",
+      "label": "Product Value Evaluation #057",
+      "order": 58,
+      "cards": [
+        {
+          "title": "Airparser",
+          "finding": "Airparser identified three current jobs. Two missing order quantities returned on a repeat run, leaving open whether Human Review would catch a real omission.",
+          "url": "/articles/airparser-spreadsheet-handoff.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
+      "evaluation"
+    ],
+    "title": "What Can a Colleague Do With a Parsio Export?",
+    "url": "/articles/parsio-spreadsheet-handoff.html",
+    "description": "Parsio supplied enough detail to check a bill from the first export. Filtering the order list by product hid the unloading instructions, and the job table needed applicant IDs.",
+    "publishedAt": "2026-12-29T00:46:50Z",
+    "pve": {
+      "id": "pve-056",
+      "label": "Product Value Evaluation #056",
+      "order": 57,
+      "cards": [
+        {
+          "title": "Parsio",
+          "finding": "Parsio supplied enough detail to check a bill from the first export. Filtering the order list by product hid the unloading instructions, and the job table needed applicant IDs.",
+          "url": "/articles/parsio-spreadsheet-handoff.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
+      "evaluation"
+    ],
+    "title": "Where Parseur Took Over the Work of Building a Spreadsheet",
+    "url": "/articles/parseur-building-a-spreadsheet.html",
+    "description": "Parseur logged four supplier documents in consistent columns and kept nine job records sortable after export. A search for Zendesk missed an applicant whose job description named it.",
+    "publishedAt": "2026-12-29T00:46:50Z",
+    "pve": {
+      "id": "pve-055",
+      "label": "Product Value Evaluation #055",
+      "order": 56,
+      "cards": [
+        {
+          "title": "Parseur · English documents",
+          "finding": "Parseur logged four supplier documents in consistent columns and kept nine job records sortable after export. A search for Zendesk missed an applicant whose job description named it.",
+          "url": "/articles/parseur-building-a-spreadsheet.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Value in Use",
     "contentType": "article",
     "title": "Who Explains the Value of a Product Now?",
     "url": "/articles/who-explains-product-value-now.html",

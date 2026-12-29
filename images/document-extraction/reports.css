@@ -1,0 +1,81 @@
+/* Document extraction series. The site stylesheet supplies the shared article layout. */
+.article-header h1 { overflow-wrap: anywhere; text-wrap: balance; }
+.documents { max-width: 910px; overflow-wrap: anywhere; }
+.documents [id] { scroll-margin-top: 96px; }
+.documents a { text-underline-offset: .18em; }
+.documents .contents, .documents .related div { display:flex; gap:.4rem 1.1rem; flex-wrap:wrap; font-size:.9rem; }
+.documents .contents { margin:0 0 2rem; padding-bottom:1rem; border-bottom:1px solid var(--rule); }
+.documents .related { margin-top:3rem; border-top:1px solid var(--rule); }
+.documents .related h2 { font-size:1.45rem; margin:1.5rem 0 .8rem; }
+.documents .related p { margin-bottom:.8rem; }
+.documents .article-cta a { color:#fff; }
+.documents .article-cta p:last-child, .documents blockquote p:last-child { margin-bottom:0; }
+.documents p.caption { font-size:.88rem; color:#1e498d; margin:1.8rem 0 .6rem; break-after:avoid; }
+.documents figure { margin:1.5rem 0; break-inside:avoid; }
+.documents figure img { border-radius:0; box-shadow:none; }
+.documents figcaption, .documents .shot p { font-size:.87rem; color:#465d78; line-height:1.5; margin:.6rem 0; }
+.documents button { font:inherit; cursor:pointer; }
+.documents .evidence button, .documents .source button, .documents .zoom { display:block; width:100%; border:0; background:white; cursor:zoom-in; overflow:auto; }
+.documents .evidence button, .documents .viewport, .documents .zoom { border:1px solid #ced9e6; }
+.documents .viewport, .documents .zoom.large, .documents button.zoom { max-height:78vh; overflow:auto; overscroll-behavior-x:contain; }
+.documents .source button[aria-pressed=true] { width:1100px; cursor:zoom-out; }
+.documents #invoice+figure { max-width:535px; }
+.documents #invoice+figure button[aria-pressed=true] { width:850px; }
+.documents .zoom.large img, .documents button.zoom img { width:1450px; max-width:none; cursor:zoom-out; }
+.documents #invoice-preview .zoom.large img { width:1200px; }
+.documents .choices { background:#edf4fe; display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px; font-size:.85rem; }
+.documents .choices span { margin-right:auto; }
+.documents .choices button { border:1px solid #95aecf; border-radius:5px; background:white; color:#214578; padding:5px 11px; }
+.documents .choices button[aria-pressed=true] { background:#163771; color:white; }
+.documents table { width:100%; border-collapse:collapse; line-height:1.48; font-size:.92rem; font-variant-numeric:tabular-nums; margin:0 0 1.6rem; }
+.documents tr { break-inside:avoid; }
+.documents th,.documents td { padding:.65rem; font-size:inherit; letter-spacing:normal; text-transform:none; color:var(--ink-soft); border-bottom:1px solid #cfdaea; }
+.documents td { font-weight:400; }
+.documents thead th { background:#173657; color:white; font-weight:500; }
+.documents tbody tr:nth-child(even) { background:var(--wash); }
+.documents tbody th { width:17%; color:#105852; }
+.documents .compare tbody th a { color:#105852; }
+.documents .compare th:nth-child(2) { width:37%; }
+.documents .raw { font-size:.85rem; }
+.documents .raw td,.documents .raw th { padding:9px 7px; border:1px solid #ccd8eb; }
+.documents .raw th { font:500 .75rem/1.48 ui-monospace,Menlo,monospace; overflow-wrap:anywhere; }
+.documents .raw td:empty { background:#fff3d7; }
+.documents .example { margin:1.5rem 0; border:1px solid #b8c9db; border-radius:8px; overflow:hidden; break-inside:avoid; }
+.documents .example table { margin:0; }
+.documents .example .label { padding:13px 15px; font-size:.84rem; line-height:1.4; color:white; background:#15385e; }
+.documents #filter:not([hidden]) { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; padding:12px 14px; background:#f1f6fb; font-size:.9rem; }
+.documents #filter label { cursor:pointer; display:flex; align-items:center; gap:8px; }
+.documents #filter input { height:19px; width:19px; accent-color:#05635e; flex:none; }
+.documents .example thead th { background:#eaf1ff; font-size:.85rem; color:#294864; }
+.documents .example td:nth-child(2) { font-weight:600; background:#fff4c9; }
+.documents .example td { border-bottom:none; }
+.documents #method { font-size:1.4rem; border-top:1px solid #ced9e6; padding-top:24px; }
+.documents #method+p,.documents #appendix+p { font-size:.92rem; color:#465d78; }
+@media screen and (max-width:910px) {
+ .documents table.raw,.documents .raw tbody,.documents .raw tr { display:block; width:100%; }
+ .documents .raw thead,.documents .compare thead,.documents .summary thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+ .documents .raw tr { margin-bottom:12px; border:1px solid #cdd9ea; }
+ .documents .raw tr td { display:grid; grid-template-columns:40% minmax(0,1fr); gap:10px; font-size:.87rem; border:none; border-bottom:1px solid #d3dfef; }
+ .documents .raw td::before { content:attr(data-label); color:#2c5084; font:.75rem/1.45 ui-monospace,monospace; }
+ .documents .raw td:empty::after { content:'empty'; font-style:italic; color:#754d04; }
+ .documents :is(.summary,.compare),.documents :is(.summary,.compare) :is(tbody,tr,td,th[scope=row]) { display:block; width:100%; }
+ .documents :is(.summary,.compare) tbody th { background:#173657; color:white; }
+ .documents .compare tbody th a { color:white; }
+ .documents :is(.summary,.compare) td::before { display:block; content:attr(data-label); color:#215385; font-weight:600; font-size:.84rem; margin-bottom:3px; }
+ .documents :is(.summary,.compare) tr { margin-bottom:14px; }
+}
+@media screen and (max-width:600px) {
+ .documents .example table { table-layout:fixed; }
+ .documents .example th,.documents .example td { font-size:12px; padding:9px 4px; }
+ .documents .example th:nth-child(2) { width:21%; }
+ .documents .example th:nth-child(3) { width:28%; }
+ .documents .article-cta { padding:1.35rem; }
+}
+@media print {
+ .documents .contents,.documents #filter:not([hidden]),.documents .choices { display:none; }
+ .documents .viewport,.documents .zoom.large,.documents button.zoom { max-height:none; overflow:visible; }
+ .documents .source button[aria-pressed=true],.documents #invoice+figure button[aria-pressed=true],.documents .zoom.large img,.documents button.zoom img { width:100%; }
+ .documents .example tr[hidden] { display:table-row; }
+ .documents table { font-size:9pt; }
+ .documents h2,.documents h3 { break-after:avoid; }
+}
