@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Better Stack | Product Decision Review sample | IC Eight</title>
+<meta name="description" content="We edited one sentence in a Better Stack outage notice. Compare two test runs to see when the operator had to publish the recovery manually.">
+<meta name="robots" content="noindex,follow">
+<meta property="og:title" content="Better Stack | Product Decision Review sample | IC Eight">
+  <meta property="og:description" content="We edited one sentence in a Better Stack outage notice. Compare two test runs to see when the operator had to publish the recovery manually.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ic-eight.com/better-stack-pdr-sample.html">
+  <meta property="og:image" content="https://ic-eight.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Better Stack | Product Decision Review sample | IC Eight">
+  <meta name="twitter:description" content="We edited one sentence in a Better Stack outage notice. Compare two test runs to see when the operator had to publish the recovery manually.">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QTS33LQ0MB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QTS33LQ0MB');
+  </script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#f5f7fa;color:#10213b}
+:root{--night:#09162e;--sea:#006855;--muted:#465e76;--line:#d5dfe8;--mint:#90ead6}
+a{color:#165292;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f49a48;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}h1,h2{line-height:1.08;letter-spacing:-.042em;text-wrap:balance}
+.wrap{width:min(1120px,90%);margin:auto}
+header,footer{color:white;background:var(--night)}
+header{background:radial-gradient(ellipse at 88% 17%,#153559,transparent 59%),var(--night)}
+nav,.split,.pair,.row,.labelrow{display:flex;align-items:center;justify-content:space-between;gap:14px}
+nav{padding:19px 0;border-bottom:1px solid #ffffff35;font-size:14px}nav a,footer a{text-decoration:none;color:white}nav a:hover,footer a:hover{text-decoration:underline}
+.brand{letter-spacing:.19em;font-weight:650;white-space:nowrap}.brand:after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;transform:rotate(45deg);border:1px solid #8af}
+.tag,.labelrow,.key{font-size:12px;line-height:1.45;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--sea)}
+header .tag,footer .tag{color:var(--mint)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:46px 0}
+h1{font-size:clamp(42px,4.4vw,60px);margin:16px 0 21px}.lead{color:#d5e2f6;font-size:19px;max-width:475px}.intro a{display:inline-block;color:var(--mint);margin-top:24px;font-size:15px}
+figure{min-width:0;color:#10213b;background:white;border-radius:14px;padding:23px 25px 18px;box-shadow:0 14px 28px #020c1c30}
+.labelrow{color:#455e79;font-size:11px}.labelrow span+span{letter-spacing:.055em;text-align:right}
+.picker{display:flex;padding:4px;border-radius:9px;background:#e9eff5;gap:4px;margin:15px 0 8px}
+button{cursor:pointer;flex:1;line-height:1.2;background:none;border:0;color:#38516b;line-height:1.25;font-family:inherit;font-size:15px;font-weight:600;border-radius:6px;padding:11px 3px}
+button[aria-pressed=true]{background:#123259;color:white}button:hover{box-shadow:0 0 0 1px #4a6990}
+.row{padding:12px 0;border-bottom:1px solid #dfe6ef;font-size:16px}.row b{font-size:15px;text-align:right}
+.pip{display:inline-flex;align-items:center;gap:7px;color:#006753}
+.pip:before{content:"";width:8px;height:8px;flex:none;border-radius:50%;background:currentColor}
+.warn{color:#ab351e}.result{padding:13px 15px;border-radius:8px;margin-top:15px;background:#fff0e8;color:#762f1a;font-size:15px;line-height:1.42}
+.auto .result{background:#e1f6ee;color:#005a4c}
+figcaption{margin-top:12px;font-size:13px;color:var(--muted)}
+.brief{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:36px 0}
+h2{font-size:clamp(28px,2.65vw,37px);margin:10px 0 13px}.brief p:not(.tag){color:#354e67}
+.ask{padding:0 0 0 28px;border-left:3px solid #1d9985;align-self:center}
+.ask h3{font-size:21px;line-height:1.35;margin:9px 0 12px;letter-spacing:-.015em}
+.evidence{padding:30px 0;border-top:1px solid var(--line)}
+table{width:100%;margin-top:16px;border-collapse:collapse;text-align:left;font-size:15px;border-radius:9px;overflow:hidden;background:#fff}
+th,td{padding:13px 16px;vertical-align:top;border-bottom:1px solid var(--line)}th{width:23%}td{width:38.5%}
+thead{color:white;background:#142d4e}tbody th{font-weight:600}tbody tr:last-child>*{border:0}td strong{color:#873519}
+details{margin-top:20px}summary{font-size:15px;font-weight:600;cursor:pointer;color:#1f4c7c}
+.fine{color:var(--muted);font-size:14px;margin-top:13px;max-width:945px}
+footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer .copy{max-width:765px}footer .copy>p:last-child{font-size:16px;color:#cedcef}
+.cta{display:inline-block;padding:13px 21px;border-radius:8px;background:var(--mint);color:var(--night);font-weight:650;white-space:nowrap}
+@media(max-width:920px){.split{gap:4%;grid-template-columns:1fr 1.14fr}figure{padding:18px}.row{font-size:15px}.row b,button{font-size:14px}.lead{font-size:17px}}
+@media(max-width:760px){.split,.brief{grid-template-columns:1fr;gap:25px;padding:28px 0}.lead{max-width:none}.intro a{display:none}h1{font-size:clamp(34px,7.6vw,47px);margin:12px 0 15px}.ask{padding-left:17px}.pair{display:block}.cta{margin-top:18px}nav{font-size:12px;padding:16px 0}body{font-size:16px}.tag{font-size:11px}.labelrow{font-size:10px}.row{flex-wrap:wrap;gap:4px}.result{padding:11px}.picker{margin:11px 0 4px}}
+@media(max-width:600px){table,tbody,tr,th,td{display:block;width:100%}thead{position:absolute;width:1px;overflow:hidden;clip-path:inset(100%)}tbody th{background:#142d4e;color:white}td:before{content:attr(data-run);display:block;margin-bottom:2px;font-size:13px;color:var(--sea);font-weight:650}td,th{padding:11px 14px}.labelrow{gap:5px}figure{padding:15px}.row,.row b{font-size:14px}button{font-size:13px}}
+@media print{@page{size:A4;margin:13mm}body{font-size:10.5pt;background:white}.wrap{width:100%}header,footer,nav a,header .tag,footer .tag,footer .copy>p:last-child,.lead{color:#10213b;background:white}nav{padding:4px 0 10px;border-color:var(--line)}.split{display:block;padding:15px 0 5px}.lead{max-width:none;font-size:12pt}h1{font-size:26pt;margin:9px 0}h2,footer h2{font-size:18pt}figure,.intro a,summary{display:none}.brief{grid-template-columns:1fr 1fr;gap:18px;padding:18px 0}.ask h3{font-size:12pt}.ask{padding-left:12px}.evidence{padding:14px 0}table{font-size:10pt;display:table;margin-top:10px}thead{position:static;display:table-header-group;width:auto;clip-path:none;color:#10213b;background:#e5eaf2}tr{display:table-row}tbody{display:table-row-group}td,th{display:table-cell;padding:6px}td:before{display:none}tbody th{color:#10213b;background:white}.fine{font-size:9.5pt;margin-top:8px}details{margin-top:10px}footer .pair{padding:12px 0 0;border-top:1px solid var(--line);display:block}footer .copy>p:last-child{font-size:10pt}.cta{background:white;padding:0;margin-top:5px}.cta:after{content:"   hello@ic-eight.com"}}
+.save{font-size:14px;font-weight:600;margin-top:15px}.save a{display:inline-block}
+@media print{.save{display:none}body{print-color-adjust:exact}nav{border-top:4px solid #123259;padding-top:10px}.brief{padding:23px 0}.evidence{padding:18px 0}.tag,footer .tag,header .tag{color:#006855}.cta{color:#165292}thead{background:#142d4e;color:white}td,th{padding:9px}.ask{padding-left:14px}.fine{line-height:1.35}}
+@media print{footer .copy h2,footer .copy p:last-child{display:none}footer .pair{display:flex;align-items:center}footer .cta{margin:0;font-size:9pt}.brief{padding:16px 0}.evidence{padding:12px 0}.fine{margin-top:6px}td,th{padding:7px}details{margin-top:6px}.brief p{line-height:1.38}.ask h3{margin:6px 0}.tag{font-size:8pt}.split{padding:11px 0 2px}}
+</style></head>
+<body>
+<header><div class="wrap">
+<nav><a class="brand" href="https://ic-eight.com/">IC EIGHT</a><a href="https://ic-eight.com/product-decision-review.html">Product Decision Review ↗</a></nav>
+<div class="split">
+<div class="intro"><p class="tag">Better Stack &nbsp; / &nbsp; Product diligence sample</p>
+<h1>The API recovered. The public page still said it was down.</h1>
+<p class="lead">We simulated two outages with automatic updates on. In the second run, we edited one sentence to name the affected service. We then had to post the all-clear manually.</p>
+<a href="#evidence">See the exact edit and both timelines ↓</a></div>
+<figure>
+<div class="labelrow"><span>After recovery</span><span>30 Dec 2026 &nbsp;·&nbsp; UTC</span></div>
+<div class="picker" role="group" aria-label="Compare test runs">
+<button type="button" aria-pressed="false" aria-controls="result">No edit</button>
+<button type="button" aria-pressed="true" aria-controls="result">One sentence edited</button>
+</div>
+<div id="result" aria-live="polite" aria-atomic="true">
+<div class="row">Internal incident<b class="pip">Resolved</b></div>
+<div class="row">Recovery email<b class="pip">In inbox</b></div>
+<div class="row">Public API status<b class="pip warn" id="public">Downtime</b></div>
+<div class="result" id="outcome"><b>22:08:58 &nbsp;·&nbsp; Still showing downtime</b><br>More than three minutes after internal resolution, the public page still showed the outage. We posted “Resolved” manually at 22:09.</div>
+</div>
+<figcaption>IC Eight test summary · Switch between the two recorded runs.</figcaption>
+<p class="save"><a data-pdr-pdf href="/samples/IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf" download="IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf">Download the one-page review (PDF) ↓</a></p>
+</figure></div></div></header>
+<main class="wrap">
+<section class="brief" aria-labelledby="verdict">
+<div><p class="tag">Executive decision brief</p>
+<h2 id="verdict">Keep the final check in the customer’s workload.</h2>
+<p>If the investment case assumes customers can eliminate manual status updates, ask how often teams edit notices and how long they spend closing them. Keep an owner for edited incidents until that work is accounted for.</p></div>
+<div class="ask"><p class="tag">Ask the seller in the next demo</p>
+<h3>“Let support edit the outage notice. Now restore the service and change shifts. How does the next operator know the customer still sees an outage?”</h3>
+<p>Have the seller show who gets prompted, what the customer sees and which action clears the public warning.</p></div>
+</section>
+<section class="evidence" id="evidence" aria-label="Decision evidence matrix">
+<p class="tag">Decision evidence matrix &nbsp; / &nbsp; Two controlled outages</p>
+<table><thead><tr><th scope="col">Event · UTC</th><th scope="col">No edit</th><th scope="col">One sentence edited</th></tr></thead>
+<tbody>
+<tr><th scope="row">Outage detected</th><td data-run="No edit">21:56 · HTTP 500</td><td data-run="One sentence edited">22:02 · HTTP 500</td></tr>
+<tr><th scope="row">Public notice</th><td data-run="No edit">We left the automatic update untouched.</td><td data-run="One sentence edited">We replaced the text with “This simulated outage affects only the fictional Plaude API.”</td></tr>
+<tr><th scope="row">Internal resolution</th><td data-run="No edit">21:59 · Automatic</td><td data-run="One sentence edited">22:05 · Automatic</td></tr>
+<tr><th scope="row">Customer view</th><td data-run="No edit">22:00 · Better Stack posted “Plaude API recovered.” automatically.</td><td data-run="One sentence edited"><strong>22:08:58 · Still down</strong> after another healthy check. At 22:09, our manual post restored the public page to “All services are online.”</td></tr>
+</tbody></table>
+<p class="fine"><a href="https://betterstack.com/docs/uptime/creating-status-report-and-status-update/">Better Stack documents the manual step after an edit.</a> The test shows what customers could see while that step was still pending.</p>
+<p class="fine">Both incidents appeared in the same daily report. These two runs establish what happened here. They cannot establish how frequently customers edit notices or how much labor they save.</p>
+<details><summary>Test conditions and source</summary>
+<p class="fine">IC Eight ran this follow-up on December 30, 2026, using a fictional API, one Free account and three-minute monitoring checks. Both runs used the same endpoint with immediate recovery confirmation enabled. The page setting for automatic updates stayed on. We excluded preliminary connection tests. The shift change is a proposed demo.</p>
+<p class="fine">The <a href="https://ic-eight.com/articles/better-stack-connected-incident-detection-public-status-recovery.html">original October evaluation</a> used different settings. The comparison above comes from the December follow-up. This sample illustrates a hypothetical investment decision.</p></details>
+</section></main>
+<footer><div class="wrap pair"><div class="copy"><p class="tag">Private Product Decision Review &nbsp; / &nbsp; From US$2,000</p>
+<h2>Where does your customer still have to step in?</h2>
+<p>Send us one automation claim from a seller’s demo. We’ll propose a test to see where human judgment is still needed and confirm scope, timing and fee before work begins.</p></div>
+<a class="cta" href="mailto:hello@ic-eight.com?subject=Product%20Decision%20Review">Email IC Eight ↗</a></div></footer>
+<script>
+document.querySelectorAll('[data-pdr-pdf]').forEach(link => {
+  link.addEventListener('click', () => {
+    const src = new URLSearchParams(window.location.search).get('src') || '';
+    gtag('event', 'pdr_sample_pdf_click', {
+      source_code: /^[a-z0-9-]{1,64}$/.test(src) ? src : 'direct',
+      file_name: link.download
+    });
+  });
+});
+const controls=document.querySelectorAll('.picker button'), state=document.querySelector('#public'), outcome=document.querySelector('#outcome'), result=document.querySelector('#result');
+const edited=outcome.innerHTML;
+controls.forEach((button,i)=>button.addEventListener('click',()=>{
+  controls.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+  state.textContent=i?'Downtime':'Operational';
+  state.classList.toggle('warn',i===1);
+  result.classList.toggle('auto',i===0);
+  outcome.innerHTML=i?edited:'<b>22:00 &nbsp;·&nbsp; Automatically resolved</b><br>Better Stack posted “Plaude API recovered.” The operator took no extra step to publish the all-clear.';
+}));
+const notes=document.querySelector('details');let expanded=false;
+window.addEventListener('beforeprint',()=>{expanded=notes.open;notes.open=true});
+window.addEventListener('afterprint',()=>notes.open=expanded);
+</script></body></html>
