@@ -63,7 +63,7 @@ details{margin-top:20px}summary{font-size:15px;font-weight:600;cursor:pointer;co
 footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer .copy{max-width:765px}footer .copy>p:last-child{font-size:16px;color:#cedcef}
 .cta{display:inline-block;padding:13px 21px;border-radius:8px;background:var(--mint);color:var(--night);font-weight:650;white-space:nowrap}
 @media(max-width:920px){.split{gap:4%;grid-template-columns:1fr 1.14fr}figure{padding:18px}.row{font-size:15px}.row b,button{font-size:14px}.lead{font-size:17px}}
-@media(max-width:760px){.split,.brief{grid-template-columns:1fr;gap:25px;padding:28px 0}.lead{max-width:none}.intro a{display:none}h1{font-size:clamp(34px,7.6vw,47px);margin:12px 0 15px}.ask{padding-left:17px}.pair{display:block}.cta{margin-top:18px}nav{font-size:12px;padding:16px 0}body{font-size:16px}.tag{font-size:11px}.labelrow{font-size:10px}.row{flex-wrap:wrap;gap:4px}.result{padding:11px}.picker{margin:11px 0 4px}}
+@media(max-width:760px){.split,.brief{grid-template-columns:1fr;gap:25px;padding:28px 0}.lead{max-width:none}.intro a{display:inline-block;margin-top:16px}h1{font-size:clamp(34px,7.6vw,47px);margin:12px 0 15px}.ask{padding-left:17px}.pair{display:block}.cta{margin-top:18px}nav{font-size:12px;padding:16px 0}body{font-size:16px}.tag{font-size:11px}.labelrow{font-size:10px}.row{flex-wrap:wrap;gap:4px}.result{padding:11px}.picker{margin:11px 0 4px}}
 @media(max-width:600px){table,tbody,tr,th,td{display:block;width:100%}thead{position:absolute;width:1px;overflow:hidden;clip-path:inset(100%)}tbody th{background:#142d4e;color:white}td:before{content:attr(data-run);display:block;margin-bottom:2px;font-size:13px;color:var(--sea);font-weight:650}td,th{padding:11px 14px}.labelrow{gap:5px}figure{padding:15px}.row,.row b{font-size:14px}button{font-size:13px}}
 @media print{@page{size:A4;margin:13mm}body{font-size:10.5pt;background:white}.wrap{width:100%}header,footer,nav a,header .tag,footer .tag,footer .copy>p:last-child,.lead{color:#10213b;background:white}nav{padding:4px 0 10px;border-color:var(--line)}.split{display:block;padding:15px 0 5px}.lead{max-width:none;font-size:12pt}h1{font-size:26pt;margin:9px 0}h2,footer h2{font-size:18pt}figure,.intro a,summary{display:none}.brief{grid-template-columns:1fr 1fr;gap:18px;padding:18px 0}.ask h3{font-size:12pt}.ask{padding-left:12px}.evidence{padding:14px 0}table{font-size:10pt;display:table;margin-top:10px}thead{position:static;display:table-header-group;width:auto;clip-path:none;color:#10213b;background:#e5eaf2}tr{display:table-row}tbody{display:table-row-group}td,th{display:table-cell;padding:6px}td:before{display:none}tbody th{color:#10213b;background:white}.fine{font-size:9.5pt;margin-top:8px}details{margin-top:10px}footer .pair{padding:12px 0 0;border-top:1px solid var(--line);display:block}footer .copy>p:last-child{font-size:10pt}.cta{background:white;padding:0;margin-top:5px}.cta:after{content:"   hello@ic-eight.com"}}
 .save{font-size:14px;font-weight:600;margin-top:15px}.save a{display:inline-block}
@@ -77,7 +77,7 @@ footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer
 <div class="intro"><p class="tag">Better Stack &nbsp; / &nbsp; Product diligence sample</p>
 <h1>The API recovered. The public page still said it was down.</h1>
 <p class="lead">We simulated two outages with automatic updates on. In the second run, we edited one sentence to name the affected service. We then had to post the all-clear manually.</p>
-<a href="#evidence">See the exact edit and both timelines ↓</a></div>
+<a data-pdr-pdf href="/samples/IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf" download="IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf">Download PDF brief (with screen evidence) ↓</a></div>
 <figure>
 <div class="labelrow"><span>After recovery</span><span>30 Dec 2026 &nbsp;·&nbsp; UTC−3</span></div>
 <div class="picker" role="group" aria-label="Compare test runs">
@@ -91,7 +91,7 @@ footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer
 <div class="result" id="outcome"><b>19:08:58 &nbsp;·&nbsp; Still showing downtime</b><br>More than three minutes after internal resolution, the public page still showed the outage. We posted “Resolved” manually at 19:09.</div>
 </div>
 <figcaption>IC Eight test summary · Switch between the two recorded runs.</figcaption>
-<p class="save"><a data-pdr-pdf href="/samples/IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf" download="IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf">Download the two-page review (PDF) ↓</a></p>
+<p class="save"><a href="#evidence">See the exact edit and both timelines ↓</a></p>
 </figure></div></div></header>
 <main class="wrap">
 <section class="brief" aria-labelledby="verdict">
