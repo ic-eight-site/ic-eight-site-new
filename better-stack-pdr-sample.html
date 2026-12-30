@@ -79,7 +79,7 @@ footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer
 <p class="lead">We simulated two outages with automatic updates on. In the second run, we edited one sentence to name the affected service. We then had to post the all-clear manually.</p>
 <a href="#evidence">See the exact edit and both timelines ↓</a></div>
 <figure>
-<div class="labelrow"><span>After recovery</span><span>30 Dec 2026 &nbsp;·&nbsp; UTC</span></div>
+<div class="labelrow"><span>After recovery</span><span>30 Dec 2026 &nbsp;·&nbsp; UTC−3</span></div>
 <div class="picker" role="group" aria-label="Compare test runs">
 <button type="button" aria-pressed="false" aria-controls="result">No edit</button>
 <button type="button" aria-pressed="true" aria-controls="result">One sentence edited</button>
@@ -88,10 +88,10 @@ footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer
 <div class="row">Internal incident<b class="pip">Resolved</b></div>
 <div class="row">Recovery email<b class="pip">In inbox</b></div>
 <div class="row">Public API status<b class="pip warn" id="public">Downtime</b></div>
-<div class="result" id="outcome"><b>22:08:58 &nbsp;·&nbsp; Still showing downtime</b><br>More than three minutes after internal resolution, the public page still showed the outage. We posted “Resolved” manually at 22:09.</div>
+<div class="result" id="outcome"><b>19:08:58 &nbsp;·&nbsp; Still showing downtime</b><br>More than three minutes after internal resolution, the public page still showed the outage. We posted “Resolved” manually at 19:09.</div>
 </div>
 <figcaption>IC Eight test summary · Switch between the two recorded runs.</figcaption>
-<p class="save"><a data-pdr-pdf href="/samples/IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf" download="IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf">Download the one-page review (PDF) ↓</a></p>
+<p class="save"><a data-pdr-pdf href="/samples/IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf" download="IC_Eight_Better_Stack_Product_Decision_Review_Sample.pdf">Download the two-page review (PDF) ↓</a></p>
 </figure></div></div></header>
 <main class="wrap">
 <section class="brief" aria-labelledby="verdict">
@@ -104,12 +104,12 @@ footer .pair{padding:33px 0;gap:5%}footer h2{font-size:30px;margin:10px 0}footer
 </section>
 <section class="evidence" id="evidence" aria-label="Decision evidence matrix">
 <p class="tag">Decision evidence matrix &nbsp; / &nbsp; Two controlled outages</p>
-<table><thead><tr><th scope="col">Event · UTC</th><th scope="col">No edit</th><th scope="col">One sentence edited</th></tr></thead>
+<table><thead><tr><th scope="col">Event · UTC−3</th><th scope="col">No edit</th><th scope="col">One sentence edited</th></tr></thead>
 <tbody>
-<tr><th scope="row">Outage detected</th><td data-run="No edit">21:56 · HTTP 500</td><td data-run="One sentence edited">22:02 · HTTP 500</td></tr>
+<tr><th scope="row">Outage detected</th><td data-run="No edit">18:56 · HTTP 500</td><td data-run="One sentence edited">19:02 · HTTP 500</td></tr>
 <tr><th scope="row">Public notice</th><td data-run="No edit">We left the automatic update untouched.</td><td data-run="One sentence edited">We replaced the text with “This simulated outage affects only the fictional Plaude API.”</td></tr>
-<tr><th scope="row">Internal resolution</th><td data-run="No edit">21:59 · Automatic</td><td data-run="One sentence edited">22:05 · Automatic</td></tr>
-<tr><th scope="row">Customer view</th><td data-run="No edit">22:00 · Better Stack posted “Plaude API recovered.” automatically.</td><td data-run="One sentence edited"><strong>22:08:58 · Still down</strong> after another healthy check. At 22:09, our manual post restored the public page to “All services are online.”</td></tr>
+<tr><th scope="row">Internal resolution</th><td data-run="No edit">18:59 · Automatic</td><td data-run="One sentence edited">19:05 · Automatic</td></tr>
+<tr><th scope="row">Customer view</th><td data-run="No edit">19:00 · Better Stack posted “Plaude API recovered.” automatically.</td><td data-run="One sentence edited"><strong>19:08:58 · Still down</strong> after another healthy check. At 19:09, our manual post restored the public page to “All services are online.”</td></tr>
 </tbody></table>
 <p class="fine"><a href="https://betterstack.com/docs/uptime/creating-status-report-and-status-update/">Better Stack documents the manual step after an edit.</a> The test shows what customers could see while that step was still pending.</p>
 <p class="fine">Both incidents appeared in the same daily report. These two runs establish what happened here. They cannot establish how frequently customers edit notices or how much labor they save.</p>
@@ -138,7 +138,7 @@ controls.forEach((button,i)=>button.addEventListener('click',()=>{
   state.textContent=i?'Downtime':'Operational';
   state.classList.toggle('warn',i===1);
   result.classList.toggle('auto',i===0);
-  outcome.innerHTML=i?edited:'<b>22:00 &nbsp;·&nbsp; Automatically resolved</b><br>Better Stack posted “Plaude API recovered.” The operator took no extra step to publish the all-clear.';
+  outcome.innerHTML=i?edited:'<b>19:00 &nbsp;·&nbsp; Automatically resolved</b><br>Better Stack posted “Plaude API recovered.” The operator took no extra step to publish the all-clear.';
 }));
 const notes=document.querySelector('details');let expanded=false;
 window.addEventListener('beforeprint',()=>{expanded=notes.open;notes.open=true});
