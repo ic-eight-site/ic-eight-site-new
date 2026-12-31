@@ -3,6 +3,30 @@
     "tag": "Value in Use",
     "contentType": "pve",
     "pveRoles": [
+      "evaluation"
+    ],
+    "title": "Can a Packer Use Scanpacker Without Looking Up Each Item on the Order?",
+    "url": "/articles/scanpacker-shopify-packing-checks.html",
+    "description": "On two deliberately mispicked trays, the packer set flagged pouches aside and kept scanning. We tested when the packer still needed to consult the Shopify order.",
+    "publishedAt": "2026-12-31T20:51:08Z",
+    "pve": {
+      "id": "pve-060",
+      "label": "Product Value Evaluation #060",
+      "order": 61,
+      "cards": [
+        {
+          "title": "Scanpacker",
+          "finding": "On two deliberately mispicked trays, the packer set flagged pouches aside and kept scanning. We tested when the packer still needed to consult the Shopify order.",
+          "url": "/articles/scanpacker-shopify-packing-checks.html",
+          "linkLabel": "Read the evaluation →"
+        }
+      ]
+    }
+  },
+  {
+    "tag": "Value in Use",
+    "contentType": "pve",
+    "pveRoles": [
       "comparison",
       "cross-pve-synthesis"
     ],
