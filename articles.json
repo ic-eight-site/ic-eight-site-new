@@ -27,18 +27,6 @@
     "tag": "Value in Use",
     "contentType": "pve",
     "pveRoles": [
-      "comparison",
-      "cross-pve-synthesis"
-    ],
-    "title": "We Gave Five AI Document Extraction Tools the Same Paperwork. What Work Disappeared?",
-    "url": "/articles/five-ai-document-extraction-tools-same-paperwork.html",
-    "description": "An email asked for 60 cable guides. The attached order said 90. We tested what a colleague could do with spreadsheets from Parseur, Parsio, Airparser, DocuPipe and Trail across orders, accounting and recruiting.",
-    "publishedAt": "2026-12-29T00:46:50Z"
-  },
-  {
-    "tag": "Value in Use",
-    "contentType": "pve",
-    "pveRoles": [
       "evaluation"
     ],
     "title": "Can a Colleague Act on a Spreadsheet from Trail (formerly Nanonets)?",
