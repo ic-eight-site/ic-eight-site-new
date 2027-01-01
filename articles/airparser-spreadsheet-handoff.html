@@ -56,6 +56,7 @@
   <link rel="stylesheet" href="/navigation.css">
   <script src="/navigation.js" defer></script>
   <link rel="stylesheet" href="/images/document-extraction/reports.css">
+  <link rel="stylesheet" href="/pve-report.css">
 </head>
 <body>
 
@@ -111,41 +112,26 @@
   <p class="article-series-context"><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">Compare all five tools on the same paperwork →</a></p>
 </div>
 <div class="divider"></div>
-<article class="article-body documents airparser">
-<div class="contents" aria-label="Report sections"><a href="#summary">Findings</a><a href="#roles">Roles</a><a href="#setup">Setup</a><a href="#recruiting">Recruiting</a><a href="#accounting">Accounting</a><a href="#orders">Sales</a><a href="#audit">Quantity audit</a><a href="#implications">Verdict</a><a href="#limits">Limits</a></div>
+<article class="article-body pve-report documents airparser">
+
 <p>Where did applicant CV-682 run onboarding workshops? The résumé described three jobs in three short paragraphs. In the Excel file we downloaded from <a href="https://airparser.com/">Airparser</a>, we found the answer on row six of the <strong>experience</strong> sheet. The workshops were part of a Customer Success Specialist role at Willowdock Labs. The job ran from January 2022 through April 2024. The same row told us the applicant used HubSpot to track adoption.</p>
 <p>A purchase order seemed simpler. How many rack clips should the warehouse pack? The PDF had one item, a column headed “UNITS” and the number 48. The spreadsheet had the clips, the depot and the delivery date. The quantity cell was empty.</p>
 <p>We wanted to know <strong>how far a colleague could get with the export alone</strong>. We simulated three everyday tasks and checked the resulting spreadsheets against the source documents. One of the most revealing cases was an invoice where every dollar amount in the spreadsheet was right. Yet the amounts a colleague could add up came to $25 more than the invoice total.</p>
 <h2 id="summary">Key Findings</h2>
-<table class="summary t0" aria-label="Key findings by role">
-<thead>
-<tr>
-<th scope="col">Role</th>
-<th scope="col">What a colleague could do with the export</th>
-<th scope="col">Where a person still had to step in</th>
-</tr>
-</thead>
-<tbody><tr>
-<th scope="row">Recruiting coordinator</th>
-<td data-label="What a colleague could do with the export">Look up the employer, title, months and duties for all nine jobs across three résumés.</td>
-<td data-label="Where a person still had to step in">Filter for current jobs, add applicant IDs to a standalone job list and verify any exact dates.</td>
-</tr>
-<tr>
-<th scope="row">Accounting clerk</th>
-<td data-label="What a colleague could do with the export">Register three invoices and a receipt, including eight line items. Reconstruct two totals from the breakdown.</td>
-<td data-label="Where a person still had to step in">Look up two deductions and check payment evidence and expense categories.</td>
-</tr>
-<tr>
-<th scope="row">Sales coordinator</th>
-<td data-label="What a colleague could do with the export">Start preparing a quote from one of five incoming messages.</td>
-<td data-label="Where a person still had to step in">Read the other inquiry, match orders to attachments, recognize a second copy and resolve conflicting quantities.</td>
-</tr>
-</tbody></table>
+<table class="pve-findings" aria-labelledby="summary">
+<thead><tr><th scope="col">Role</th><th scope="col">Where Airparser helped</th><th scope="col">What the team still had to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Recruiting coordinator</th><td data-label="Where Airparser helped">Look up the employer, title, months and duties for all nine jobs across three résumés.</td><td data-label="What the team still had to do">Filter for current jobs, add applicant IDs to a standalone job list and verify any exact dates.</td></tr>
+<tr><th scope="row">Accounting clerk</th><td data-label="Where Airparser helped">Register three invoices and a receipt, including eight line items. Reconstruct two totals from the breakdown.</td><td data-label="What the team still had to do">Look up two deductions and check payment evidence and expense categories.</td></tr>
+<tr><th scope="row">Sales coordinator</th><td data-label="Where Airparser helped">Start preparing a quote from one of five incoming messages.</td><td data-label="What the team still had to do">Read the other inquiry, match orders to attachments, recognize a second copy and resolve conflicting quantities.</td></tr>
+</tbody>
+</table>
 <p>The clearest case for using the export came from recruiting. We could follow a job from the applicant’s own account to a spreadsheet row and use that row to answer a colleague’s question.</p>
-<h2 id="roles">Why these three jobs?</h2>
+<h2 id="setup">Evaluation setup</h2>
+<h3 id="roles">Why these three jobs?</h3>
 <p>Airparser describes extracting data from <a href="https://airparser.com/">different document layouts</a> and <a href="https://help.airparser.com/data-export-integrations/reviewing-and-exporting-parsed-data">exporting the results</a>. Its <a href="https://airparser.com/email-parser/">email parser</a> can suggest fields from a message and process attachments. Its <a href="https://airparser.com/cv-parser/">résumé parser</a> offers to turn work histories and education into structured records. We chose three simulated roles to see what happens when the person using those records needs information from different parts of the source.</p>
 <p>A clerk checking a supplier’s bill needs the amounts that explain the total. A sales coordinator needs to know when two documents belong to one order. A recruiting coordinator needs to keep several employers and sets of duties straight within a single document. In each job, the question was whether someone else would have to read the source and piece those facts together again.</p>
-<h2 id="setup">How we set up the inboxes</h2>
+<h3>How we set up the inboxes</h3>
 <p>We worked through accounting, sales and recruiting in that order, starting with an empty inbox for each. The new accounting inbox invited us to “Send your first document.” In each inbox, we supplied one English sample and saved its individual result. We opened <strong>Extraction Schema</strong> to see the fields Airparser had generated, then used them unchanged for every subsequent document in that inbox. We added no fields, made no corrections and ran no document through again during first use.</p>
 <p>We recorded the first invoice result about 25 seconds after uploading the file. That interval included checking the screen. Getting the whole set out took a few more steps. We opened <strong>Parsed Data &amp; Export</strong>, requested the default Excel workbook and picked up the file from the notification bell. We also downloaded the list as CSV. The choice mattered as soon as we wanted to look up a job or trace a purchase order.</p>
 <p>We recorded our first impressions before checking the original documents against the screens and unedited downloads. The excerpts preserve the selected column names, values and empty cells. We show Excel’s Boolean values as TRUE and FALSE.</p>

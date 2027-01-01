@@ -56,6 +56,7 @@
   <link rel="stylesheet" href="/navigation.css">
   <script src="/navigation.js" defer></script>
   <link rel="stylesheet" href="/images/document-extraction/reports.css">
+  <link rel="stylesheet" href="/pve-report.css">
 </head>
 <body>
 
@@ -111,41 +112,26 @@
   <p class="article-series-context"><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">Compare all five tools on the same paperwork →</a></p>
 </div>
 <div class="divider"></div>
-<article class="article-body documents trail">
-<div class="contents" aria-label="Report sections"><a href="#summary">Findings</a><a href="#roles">Roles</a><a href="#setup">Setup</a><a href="#orders">Sales</a><a href="#accounting">Accounting</a><a href="#recruiting">Recruiting</a><a href="#download">Downloads</a><a href="#implications">Verdict</a><a href="#limits">Limits</a></div>
+<article class="article-body pve-report documents trail">
+
 <p>We gave Trail’s default agent, Nano, the same email and purchase order twice. The first spreadsheet said <strong>“Arrange the order.”</strong> The second said <strong>“Check with customer first.”</strong> The buyer had asked for 60 cable guides in the email and 90 on the purchase order.</p>
 <p>On the first pass we asked for the next action. On the second we also asked Nano to check whether the two documents agreed. We gave it neither quantity in our instructions. <strong>This time, a colleague with just the spreadsheet could explain why the order should wait.</strong></p>
 <figure class="evidence" id="order-review"><button type="button" aria-label="Enlarge screenshot" aria-pressed="false"><img alt="Selecting the extracted value shows 60 cable guides beside the 90 units on purchase order PO-7826." src="/images/document-extraction/order-review.jpg"></button><figcaption>First pass, during our audit. We opened the PDF and selected the extracted cell to bring 60 and 90 into view together. The first spreadsheet alone showed only 60. <span>Click to enlarge.</span></figcaption></figure>
 <p>What else would a colleague need before acting on one of these files? We tried explaining a supplier’s total and finding an applicant’s jobs after sorting by employer. In all three roles, we opened the workbook and asked what someone could do with it once the conversation was gone.</p>
 <h2 id="summary">Key Findings</h2>
-<table class="summary t0" aria-label="Key findings by role">
-<thead>
-<tr>
-<th scope="col">Role</th>
-<th scope="col">What the colleague could use</th>
-<th scope="col">What the sender still needed to do</th>
-</tr>
-</thead>
-<tbody><tr>
-<th scope="row">Order coordinator</th>
-<td data-label="What the colleague could use">On the repeat, both quantities and the reason to ask the buyer before shipping.</td>
-<td data-label="What the sender still needed to do">Distinguish a real conflict from an extra delivery instruction and correct the response to a request for sizes.</td>
-</tr>
-<tr>
-<th scope="row">Accounting clerk</th>
-<td data-label="What the colleague could use">A note explaining each total and identifying the paid receipt.</td>
-<td data-label="What the sender still needed to do">Check the reference field and convert twelve amounts back to numbers before adding them up.</td>
-</tr>
-<tr>
-<th scope="row">Recruiting coordinator</th>
-<td data-label="What the colleague could use">Nine sortable jobs with an applicant ID on every row in the final download.</td>
-<td data-label="What the sender still needed to do">Open the downloaded file and verify its contents. Two follow-up requests helped us get from a list of tools to a usable job history.</td>
-</tr>
-</tbody></table>
-<h2 id="roles">Why these three jobs?</h2>
+<table class="pve-findings" aria-labelledby="summary">
+<thead><tr><th scope="col">Role</th><th scope="col">Where Trail helped</th><th scope="col">What the team still had to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Order coordinator</th><td data-label="Where Trail helped">On the repeat, both quantities and the reason to ask the buyer before shipping.</td><td data-label="What the team still had to do">Distinguish a real conflict from an extra delivery instruction and correct the response to a request for sizes.</td></tr>
+<tr><th scope="row">Accounting clerk</th><td data-label="Where Trail helped">A note explaining each total and identifying the paid receipt.</td><td data-label="What the team still had to do">Check the reference field and convert twelve amounts back to numbers before adding them up.</td></tr>
+<tr><th scope="row">Recruiting coordinator</th><td data-label="Where Trail helped">Nine sortable jobs with an applicant ID on every row in the final download.</td><td data-label="What the team still had to do">Open the downloaded file and verify its contents. Two follow-up requests helped us get from a list of tools to a usable job history.</td></tr>
+</tbody>
+</table>
+<h2 id="setup">Evaluation setup</h2>
+<h3 id="roles">Why these three jobs?</h3>
 <p>Our starting point was <a href="https://nanonets.com/products/data-extraction">Nanonets’ description of document extraction</a>. Two promises mattered for these tasks. The software could extract line items and help a reviewer trace values back to the original document. We wanted to see which details stayed together when the work passed to a colleague. A quantity belongs to an order, a charge helps explain a bill and a job belongs to an applicant. We built three assignments around those relationships.</p>
 <p>When our account could not sign in to the Legacy App, we chose <strong>Nanonets AI Agents</strong>. The welcome screen read “Nanonets is now Trail.” We evaluated Nano in that workspace on the Free Plan. The Legacy App, its review queues and the Starter plan were outside this evaluation.</p>
-<h2 id="setup">How we tested the handoff</h2>
+<h3>How we tested the handoff</h3>
 <p>We simulated the accounting clerk, order coordinator and recruiting coordinator in that order. Each started a fresh task with a request for an Excel file in ordinary English. We added one case at a time, let Nano choose the columns and asked it to keep them as the list grew. We saved the responses and downloads and checked them against the synthetic English originals used in our comparison of extraction tools.</p>
 <p>The first workbooks told us what Nano extracted. We went a step further to see what it would take to prepare a file for a colleague. We continued the original accounting task after inspecting the four rows. For orders and recruiting we started fresh tasks with the same documents and more specific instructions. For the first runs we used the workbooks recovered from task history, as described below. We accepted no suggested rules and edited no cells in the original downloads.</p>
 <h2 id="orders">Order intake — Two reasons to check with the customer</h2>

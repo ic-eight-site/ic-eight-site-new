@@ -56,6 +56,7 @@
   <link rel="stylesheet" href="/navigation.css">
   <script src="/navigation.js" defer></script>
   <link rel="stylesheet" href="/images/document-extraction/reports.css">
+  <link rel="stylesheet" href="/pve-report.css">
 </head>
 <body>
 
@@ -111,41 +112,26 @@
   <p class="article-series-context"><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">Compare all five tools on the same paperwork →</a></p>
 </div>
 <div class="divider"></div>
-<article class="article-body documents docupipe">
-<div class="contents" aria-label="Report sections"><a href="#summary">Findings</a><a href="#roles">Roles</a><a href="#setup">Setup</a><a href="#sales">Sales</a><a href="#accounting">Accounting</a><a href="#recruiting">Recruiting</a><a href="#routing">Routing</a><a href="#review">Review</a><a href="#implications">Verdict</a><a href="#limits">Limits</a></div>
+<article class="article-body pve-report documents docupipe">
+
 <p>We deliberately asked for 60 cable guides in a test email and put 90 on the attached purchase order. <a href="https://www.docupipe.ai/">DocuPipe</a> copied both numbers correctly. A warehouse working from the order lines in our Excel download would see only 90.</p>
 <p>We left the intended quantity open. Could a colleague catch the conflict before shipment? In our simulation, the sales coordinator had seen the two results in succession. We matched the order number by eye and put the order on hold. A colleague opening the workbook would have had to find the second quantity on another sheet. Even the arithmetic on the order checked out. Ninety units at $2.75 came to exactly the $247.50 the buyer had put on the form.</p>
 <p>We tested DocuPipe in three jobs with the same question in mind. <strong>How much of the work we had just done would the next person have to do again?</strong> The strongest case for using DocuPipe came from three résumés, including one written in paragraphs.</p>
 <h2 id="summary">Key Findings</h2>
-<table class="summary t0" aria-label="Key findings by role">
-<thead>
-<tr>
-<th scope="col">Role</th>
-<th scope="col">What the export made possible</th>
-<th scope="col">What the next person still needed</th>
-</tr>
-</thead>
-<tbody><tr>
-<th scope="row">Sales coordinator</th>
-<td data-label="What the export made possible">Prepare a quote for 36 display stands and build a list of order lines.</td>
-<td data-label="What the next person still needed">Match messages to orders, catch a second copy and check conflicting quantities before releasing goods.</td>
-</tr>
-<tr>
-<th scope="row">Accounting clerk</th>
-<td data-label="What the export made possible">Enter eight line items and reconstruct all four totals, including two differently worded deductions.</td>
-<td data-label="What the next person still needed">Check supplier names and separate a paid receipt from invoices before planning payments.</td>
-</tr>
-<tr>
-<th scope="row">Recruiting coordinator</th>
-<td data-label="What the export made possible">Sort nine jobs by employer with the right titles, dates and duties still together.</td>
-<td data-label="What the next person still needed">Keep the original filenames and the sheet that connects them to applicant IDs.</td>
-</tr>
-</tbody></table>
+<table class="pve-findings" aria-labelledby="summary">
+<thead><tr><th scope="col">Role</th><th scope="col">Where DocuPipe helped</th><th scope="col">What the team still had to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Sales coordinator</th><td data-label="Where DocuPipe helped">Prepare a quote for 36 display stands and build a list of order lines.</td><td data-label="What the team still had to do">Match messages to orders, catch a second copy and check conflicting quantities before releasing goods.</td></tr>
+<tr><th scope="row">Accounting clerk</th><td data-label="Where DocuPipe helped">Enter eight line items and reconstruct all four totals, including two differently worded deductions.</td><td data-label="What the team still had to do">Check supplier names and separate a paid receipt from invoices before planning payments.</td></tr>
+<tr><th scope="row">Recruiting coordinator</th><td data-label="Where DocuPipe helped">Sort nine jobs by employer with the right titles, dates and duties still together.</td><td data-label="What the team still had to do">Keep the original filenames and the sheet that connects them to applicant IDs.</td></tr>
+</tbody>
+</table>
 <p>We also tried two ways to reduce the checking work. A workflow sorted four mixed documents correctly. A separate review tool took us back to the part of a page behind a value. On one invoice, it helped us tell two identical numbers apart. On the same page, it found source text for a supplier name that was wrong.</p>
-<h2 id="roles">Why these three jobs?</h2>
+<h2 id="setup">Evaluation setup</h2>
+<h3 id="roles">Why these three jobs?</h3>
 <p>DocuPipe says a business can <a href="https://www.docupipe.ai/use-cases/variable-layout-documents">define the information it needs once</a> and get the same structure back from documents with different layouts. Its examples include <a href="https://www.docupipe.ai/customers/huliot">handling purchase orders</a>, <a href="https://www.docupipe.ai/use-cases/match-purchase-orders-to-invoices">preparing invoices for matching</a> and <a href="https://www.docupipe.ai/landing/resumes">extracting work histories</a>. We chose a person responsible for handing each kind of record to a colleague.</p>
 <p>The sales coordinator needs to keep a message and its attachment together. The accounting clerk needs two suppliers’ different terms for a deduction to make sense in the same calculation. The recruiting coordinator needs to turn paragraphs into job records without moving a responsibility from one employer to another. Each gives us a way to check whether a consistent spreadsheet preserves the meaning of the source.</p>
-<h2 id="setup">How we built the workbooks</h2>
+<h3>How we built the workbooks</h3>
 <p>We simulated the accounting clerk’s job first, then the sales and recruiting roles. We used synthetic English documents and saved the initial results before auditing the spreadsheets against the originals. The tables below show selected columns and rows from the unedited Excel files. Empty cells are empty in the downloads.</p>
 <p>The first decision came just after uploading an invoice. <strong>Convert to Excel</strong> looked like a short route to a spreadsheet. We chose <strong>Extract data</strong> because we wanted the next supplier’s bill to fit the same columns. The screen explained that <strong>No Schema</strong> would let each document get its own structure. We selected <strong>Change</strong>, then <strong>Create schema</strong>, and gave DocuPipe the invoice we had just uploaded as a sample.</p>
 <p>DocuPipe’s assistant tested its draft on the invoice. The supplier’s tagline read “OFFICE / SUPPLIES” on the page. The first preview added “（三）dovetail.”</p>

@@ -56,6 +56,7 @@
   <link rel="stylesheet" href="/navigation.css">
   <script src="/navigation.js" defer></script>
   <link rel="stylesheet" href="/images/document-extraction/reports.css">
+  <link rel="stylesheet" href="/pve-report.css">
 </head>
 <body>
 
@@ -111,36 +112,20 @@
   <p class="article-series-context"><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">Compare all five tools on the same paperwork →</a></p>
 </div>
 <div class="divider"></div>
-<article class="article-body documents parsio">
+<article class="article-body pve-report documents parsio">
 
 <p>Where should the driver unload 48 rack clips? In our test of <a href="https://parsio.io/">Parsio</a>, the spreadsheet row for the clips gave us the right depot and the requested delivery date. The instruction to use receiving bay B was one row up, on a line with no product, quantity or date.</p>
 <p>Further down the file, the same 48 clips appeared again. Here too, the row with no goods on it carried the most useful information. The customer had sent a second copy in case the first attachment had gone missing. Anyone preparing the order needed to count those 48 clips once.</p>
 <p><strong>How much of the spreadsheet could Parsio prepare for us?</strong> The answer depended on which facts the next colleague needed to see together. On an invoice, Parsio gave us enough detail to check the arithmetic down to the price of a desk mat. With résumés, the choice of export determined whether a colleague could tell who had held each job.</p>
 <h2 id="summary">Key Findings</h2>
-<table class="summary t0" aria-label="Key findings by role">
-<thead>
-<tr>
-<th scope="col">Role</th>
-<th scope="col">Work Parsio took over</th>
-<th scope="col">What the team still had to do</th>
-</tr>
-</thead>
-<tbody><tr>
-<th scope="row">Accounting clerk</th>
-<td data-label="Work Parsio took over">Captured two complete line items automatically on the first invoice. One revised setup covered four layouts.</td>
-<td data-label="What the team still had to do">Check what the supplier’s wording means before relying on the payment status field.</td>
-</tr>
-<tr>
-<th scope="row">Order coordinator</th>
-<td data-label="Work Parsio took over">Extracted quantities, dates and requests from five emails and three attachments into eight rows.</td>
-<td data-label="What the team still had to do">Match the rows to four cases, recognize a repeat attachment and hold one order for clarification.</td>
-</tr>
-<tr>
-<th scope="row">Recruiting coordinator</th>
-<td data-label="Work Parsio took over">Kept employers, roles, start dates and duties together across six jobs.</td>
-<td data-label="What the team still had to do">Carry the applicant ID onto each job row and check one blank end date against the résumé.</td>
-</tr>
-</tbody></table>
+<table class="pve-findings" aria-labelledby="summary">
+<thead><tr><th scope="col">Role</th><th scope="col">Where Parsio helped</th><th scope="col">What the team still had to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Accounting clerk</th><td data-label="Where Parsio helped">Captured two complete line items automatically on the first invoice. One revised setup covered four layouts.</td><td data-label="What the team still had to do">Check what the supplier’s wording means before relying on the payment status field.</td></tr>
+<tr><th scope="row">Order coordinator</th><td data-label="Where Parsio helped">Extracted quantities, dates and requests from five emails and three attachments into eight rows.</td><td data-label="What the team still had to do">Match the rows to four cases, recognize a repeat attachment and hold one order for clarification.</td></tr>
+<tr><th scope="row">Recruiting coordinator</th><td data-label="Where Parsio helped">Kept employers, roles, start dates and duties together across six jobs.</td><td data-label="What the team still had to do">Carry the applicant ID onto each job row and check one blank end date against the résumé.</td></tr>
+</tbody>
+</table>
 <h2 id="setup">Evaluation setup</h2>
 <p>Parsio says its <a href="https://parsio.io/gpt-parser/">GPT parser</a> can follow English instructions to extract data from invoices, résumés and free-form emails without a template for each layout. Its <a href="https://parsio.io/email-parser/">email processing page</a> describes support for message bodies, attachments and repeating items. We wanted to know how much of that information the next colleague could use without opening the originals and entering it again.</p>
 <p>We chose three roles for a comparison of document extraction tools using a common set of synthetic English materials. Each role called for a different kind of spreadsheet. An accounting clerk needed a register of incoming documents from different suppliers. An order coordinator needed a colleague to see which customers were waiting for an answer and which orders could proceed. A recruiting coordinator needed to turn each applicant’s work history into jobs a colleague could sort individually.</p>

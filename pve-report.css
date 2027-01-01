@@ -1,0 +1,30 @@
+/* IC Eight PVE · shared layout from #055. Load after the site and evidence styles. */
+.article-header h1 {overflow-wrap:anywhere;text-wrap:balance}
+.article-body.pve-report {max-width:910px;overflow-wrap:anywhere}
+.pve-report [id] {scroll-margin-top:96px}
+.pve-report a {text-underline-offset:.18em}
+.pve-report figure {margin:1.5rem 0;break-inside:avoid}
+.pve-report figure img {border-radius:0;box-shadow:none}
+.pve-report figcaption,.pve-report .twins figcaption {font-size:.87rem;color:#465d78;line-height:1.5;margin:.6rem 0}
+.pve-report .pve-findings {width:100%;table-layout:fixed;border-collapse:collapse;line-height:1.48;font-size:.92rem;margin:0 0 1.6rem;font-variant-numeric:tabular-nums}
+.pve-report .pve-findings :is(th,td) {vertical-align:top;text-align:left;font-size:inherit;letter-spacing:normal;text-transform:none;line-height:inherit;padding:.76rem;border:0;border-bottom:1px solid #cfdaea;color:var(--ink-soft);background:transparent;font-weight:400}
+.pve-report .pve-findings thead th {background:#173657;color:white;font-weight:500}
+.pve-report .pve-findings tr {break-inside:avoid}
+.pve-report .pve-findings thead th:first-child {width:20%}
+.pve-report .pve-findings tbody th {width:20%;font-weight:600;color:#105852}
+.pve-report .pve-findings tbody tr:nth-child(even) {background:var(--wash)}
+.pve-report .article-cta a {color:white}
+.pve-report .article-cta p:last-child,.pve-report blockquote p:last-child {margin-bottom:0}
+@media screen and (max-width:910px) {
+ .pve-report .pve-findings thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .pve-report .pve-findings,.pve-report .pve-findings :is(tbody,tr,td,th[scope=row]) {display:block;width:100%}
+ .pve-report .pve-findings tbody th {background:#173657;color:white}
+ .pve-report .pve-findings td::before {display:block;content:attr(data-label);color:#215385;font-weight:600;font-size:.84rem;margin-bottom:3px}
+ .pve-report .pve-findings tr {margin-bottom:14px}
+ .pve-report .pve-findings tbody tr {background:var(--wash)}
+}
+@media print {
+ .pve-report h2,.pve-report h3 {break-after:avoid}
+ .pve-report .pve-findings {font-size:9pt}
+ .pve-report .pve-findings thead th {background:white;color:#173657;border-top:2px solid}
+}

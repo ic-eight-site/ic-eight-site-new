@@ -55,7 +55,8 @@
   <title>Can a Packer Use Scanpacker Without Looking Up Each Item on the Order? — IC Eight</title>
   <link rel="stylesheet" href="/navigation.css">
   <script src="/navigation.js" defer></script>
-  <style>.pick{margin:1.5em 0;width:100%;border-collapse:collapse;font-size:clamp(13px,2.6vw,17px)}.pick td,.pick th{padding:.6em .24em;text-align:center;border-bottom:1px solid #ccd5d9}.pick th{background:#f1f5f6;color:#1f3940}.pick strong{color:#913511}.pick td{color:#21303a;background:white}.key-findings{margin:2rem 0;padding:1.25rem 1.5rem;background:#f1f5f6;border-left:3px solid #285c81}.key-findings .key-findings-label{font-weight:700;margin:0 0 .75em}.key-findings p:last-child{margin:0}.article-body figure{margin-left:0;margin-right:0}.article-body figcaption{line-height:1.5;color:#43556a}</style>
+  <style>.pick{margin:1.5em 0;width:100%;border-collapse:collapse;font-size:clamp(13px,2.6vw,17px)}.pick td,.pick th{padding:.6em .24em;text-align:center;border-bottom:1px solid #ccd5d9}.pick th{background:#f1f5f6;color:#1f3940}.pick strong{color:#913511}.pick td{color:#21303a;background:white}.article-body figure{margin-left:0;margin-right:0}.article-body figcaption{line-height:1.5;color:#43556a}</style>
+  <link rel="stylesheet" href="/pve-report.css">
 </head>
 <body>
 
@@ -110,11 +111,23 @@
   <p class="article-series-context">This evaluation is part of IC Eight&rsquo;s <a href="/product-value-evaluation.html">Product Value Evaluation method</a>: a controlled examination of what a real product actually proves in use.</p>
 </div>
 <div class="divider"></div>
-<article class="article-body">
+<article class="article-body pve-report">
 
 <p><a href="https://www.scanpacker.com/docs/">Scanpacker</a> is a packing app that uses barcodes to check items and quantities against a Shopify order.</p>
 
 <p>A customer orders eight pouches in several colors and sizes. A picker collects them from the shelves and hands the tray to the packer. As each pouch comes off the tray, how does the packer decide whether it belongs in the box?</p>
+
+<h2 id="summary">Key Findings</h2>
+<table class="pve-findings" aria-labelledby="summary">
+<thead><tr><th scope="col">Task</th><th scope="col">Where Scanpacker helped</th><th scope="col">What the team still had to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Handling a warning</th><td data-label="Where Scanpacker helped">Flagged items that did not belong on the order or exceeded the ordered quantity.</td><td data-label="What the team still had to do">Set each flagged pouch aside. On both trays with picking errors, the packer waited until the tray was empty to check what to fetch.</td></tr>
+<tr><th scope="row">Checking sizes</th><td data-label="Where Scanpacker helped">Matched each barcode to the order and kept count. On three correctly picked orders, this replaced 18 separate size-label checks.</td><td data-label="What the team still had to do">Scan each of the 18 pouches and check the screen after each scan.</td></tr>
+<tr><th scope="row">Finding what remained</th><td data-label="Where Scanpacker helped">On a three-item order, each increase in the count told the packer to box the scanned pouch.</td><td data-label="What the team still had to do">On a mixed eight-item order, consult the item list to identify the remaining sizes even when no warning appeared.</td></tr>
+</tbody>
+</table>
+
+<h2 id="setup">Evaluation setup</h2>
 
 <p>We tested the same order twice, deliberately introducing different picking errors each time. The packer received Tray A in the first run and Tray B in the second. Bold entries differ from the order.</p>
 
@@ -123,19 +136,6 @@
 <p>Tray A has a second red S in place of the red M, and the yellow pouch is missing. Tray B has all eight units, but both blue pouches are the wrong size and the quantities for green S and green M are reversed.</p>
 
 <p>The packer opens the order on the computer at the packing station, picks up one item and scans its barcode. Scanpacker checks the item against the quantity ordered. When the checked count goes up, the packer puts the item in the box.</p>
-
-<div class="key-findings">
-<p class="key-findings-label">Key Findings</p>
-
-<p><strong>A warning was enough to set the item aside.</strong> On both deliberately mispicked trays, the packer waited until the tray was empty to consult the item list and decide what to fetch.</p>
-
-<p><strong>Scanpacker matched each item and kept the tally.</strong> Across three correctly picked orders, visual checking took 18 size-label checks for 18 pouches. With Scanpacker, the packer made no separate size-label checks and checked the on-screen response after each scan.</p>
-
-<p><strong>The packer still used the item list to see what was missing.</strong> In a separate three-item test, each increase in the count was enough to put the scanned pouch in the box. On a mixed eight-item order, the packer consulted the breakdown to identify the remaining sizes even though there was no warning.</p>
-
-</div>
-
-<h2>Evaluation Setup</h2>
 
 <p>On December 31, 2026, an AI tester familiar with Scanpacker used a Shopify development store and the full-feature trial of Scanpacker. The shelves, trays and movement of pouches were simulated. In this report, a “scan” means typing the barcode number in place of using a physical reader.</p>
 
@@ -149,9 +149,9 @@
 
 <p><strong>Tray B. Eight pouches on the tray, five accepted.</strong> Red S and red M went through. Each blue S triggered a warning that its barcode matched no item on the order. Yellow S and the first green S registered. The second green S triggered an overscan warning. The last pouch, a green M, registered.</p>
 
-<figure style="margin: 2rem 0;">
+<figure>
   <img src="/images/articles/scanpacker-blue-size-warning.jpg" alt="Order #1024. The warning for a blue S. The only blue pouches on the order were size M." style="width: 100%; height: auto; border-radius: 8px;">
-  <figcaption style="font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem;"><strong>Figure 1.</strong> Order #1024. The warning for a blue S. The only blue pouches on the order were size M.</figcaption>
+  <figcaption><strong>Figure 1.</strong> Order #1024. The warning for a blue S. The only blue pouches on the order were size M.</figcaption>
 </figure>
 
 <p>The packer set aside one pouch for each of the three warnings, two blue S and one green S. When the tray was empty, the screen showed 5/8. The item list showed blue M at 0/2 and green M at 1/2. The packer fetched two blue M and one green M. Scanning them brought the count to 8/8.</p>
@@ -170,9 +170,9 @@
 
 <p>On the sixth scan, Scanpacker showed Blue M at 2/2. That settled the question about the pouch in hand. The overall count of 6/8 told the packer two were left. To identify them, the packer used Green M at 1/2 and Green S at 0/1 on the same screen. One of each green size remained. The packer also checked all six lines at the end.</p>
 
-<figure style="margin: 2rem 0;">
+<figure>
   <img src="/images/articles/scanpacker-mixed-order-progress.jpg" alt="Order #1021 after scan six. Blue M is complete. Both green lines are one short." style="width: 100%; height: auto; border-radius: 8px;">
-  <figcaption style="font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem;"><strong>Figure 2.</strong> Order #1021 after scan six. Blue M is complete. Both green lines are one short.</figcaption>
+  <figcaption><strong>Figure 2.</strong> Order #1021 after scan six. Blue M is complete. Both green lines are one short.</figcaption>
 </figure>
 
 <h2>Packing three items using only the change in count</h2>
@@ -185,9 +185,9 @@
 
 <p>In an earlier test, the customer ordered one small and one medium navy pouch. The tray held two smalls. The first scan was accepted. The second triggered “Overscan detected.”</p>
 
-<figure style="margin: 2rem 0;">
+<figure>
   <img src="/images/articles/scanpacker-quantity-warning.jpg" alt="The number in the warning is the barcode for the small pouch. The message says the full quantity for that barcode has already been checked." style="width: 100%; height: auto; border-radius: 8px;">
-  <figcaption style="font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem;"><strong>Figure 3.</strong> The number in the warning is the barcode for the small pouch. The message says the full quantity for that barcode has already been checked.</figcaption>
+  <figcaption><strong>Figure 3.</strong> The number in the warning is the barcode for the small pouch. The message says the full quantity for that barcode has already been checked.</figcaption>
 </figure>
 
 <p>With the warning still on screen, the packer read the label on the pouch in hand and confirmed it was another small. The packer dismissed the warning and checked the counts. The order showed 1/2 overall, 1/1 for small and 0/1 for medium. The order still needed a medium, so the packer set the second small pouch aside.</p>
@@ -196,13 +196,13 @@
 
 <p>Another order called for two mediums, but the tray held only one. Once the packer scanned and packed it, the tray was empty. The screen still showed 1/2 and the “Finish checking” button was disabled. The packer fetched a second medium from the shelf, scanned it and put it in the box.</p>
 
-<h2 id="implications">Implications for the packing station</h2>
+<h2 id="implications">Implications and verdict</h2>
 
 <p>The difference is easiest to see when both blue pouches are right. A packer using a paper checklist by color would still find the blue line, compare sizes and quantities, and mark it off. On Tray A, the packer put both blue pouches into the box in succession without looking up or marking that line.</p>
 
 <p>For each item, the packer still checked that the scan registered. A tray can run out of items without a warning. When that happens, the item breakdown helps the packer decide what to fetch.</p>
 
-<h2>Evidence and Limits</h2>
+<h2 id="limits">Evidence and limits</h2>
 
 <p>Screenshots document the counts and warnings. The action logs record the decisions. The tester who set up the three-item order knew its contents. We did not test sound alone. The paper checklist is illustrative. The visual runs used on-screen order details. We did not measure human glances, packing time, workload or changes in shipping error rates.</p>
 

@@ -56,6 +56,7 @@
   <link rel="stylesheet" href="/navigation.css">
   <script src="/navigation.js" defer></script>
   <link rel="stylesheet" href="/images/document-extraction/reports.css">
+  <link rel="stylesheet" href="/pve-report.css">
 </head>
 <body>
 
@@ -111,37 +112,21 @@
   <p class="article-series-context"><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">Compare all five tools on the same paperwork →</a></p>
 </div>
 <div class="divider"></div>
-<article class="article-body documents parseur">
+<article class="article-body pve-report documents parseur">
 
 <p>By the time we gave <a href="https://parseur.com/">Parseur</a> an invoice for $321.15, it had already processed two invoices and a receipt from three other suppliers. All four documents looked different. We had supplied no field list, yet each supplier, date and total appeared in the right column of the same spreadsheet.</p>
 <p>The clearest example of what that buys a team came from recruiting. A product designer had also taught weekend workshops for eighteen months. Parseur kept the dates and duties of the two jobs separate, even where the dates overlapped. Once we expanded the table for export, the coordinator could reuse that work along with seven other job records.</p>
 <p>Order intake exposed a limit. Parseur extracted the right quantity from both copies of a purchase order. The accompanying message confirmed that the second attachment was a copy of the same order. Across the three tasks, the value of Parseur depended on how much of the job consisted of organizing information and how much depended on interpreting why someone had sent it.</p>
-<h2 class="findings">Key Findings</h2>
-<table class="summary" aria-label="Key findings by role">
-<thead>
-<tr>
-<th>Role</th>
-<th>Where Parseur helped</th>
-<th>What the team still had to do</th>
-</tr>
-</thead>
-<tbody><tr>
-<th scope="row">Accounting clerk</th>
-<td data-label="Where Parseur helped">Capture suppliers, dates and totals across four document layouts.</td>
-<td data-label="What the team still had to do">Separate a paid receipt from the invoices, retrieve due dates and account for freight and discounts.</td>
-</tr>
-<tr>
-<th scope="row">Order coordinator</th>
-<td data-label="Where Parseur helped">See quantities, order numbers and delivery instructions together after expanding the item details.</td>
-<td data-label="What the team still had to do">Match emails to attachments, recognize a duplicate and flag a conflicting quantity.</td>
-</tr>
-<tr>
-<th scope="row">Recruiting coordinator</th>
-<td data-label="Where Parseur helped">Export nine jobs from three résumés with dates and duties linked to the right employer.</td>
-<td data-label="What the team still had to do">Fill in one applicant’s missing tools and standardize dates and IDs for the team’s spreadsheet.</td>
-</tr>
-</tbody></table>
-<h2>Evaluation setup</h2>
+<h2 id="summary">Key Findings</h2>
+<table class="pve-findings" aria-labelledby="summary">
+<thead><tr><th scope="col">Role</th><th scope="col">Where Parseur helped</th><th scope="col">What the team still had to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Accounting clerk</th><td data-label="Where Parseur helped">Capture suppliers, dates and totals across four document layouts.</td><td data-label="What the team still had to do">Separate a paid receipt from the invoices, retrieve due dates and account for freight and discounts.</td></tr>
+<tr><th scope="row">Order coordinator</th><td data-label="Where Parseur helped">See quantities, order numbers and delivery instructions together after expanding the item details.</td><td data-label="What the team still had to do">Match emails to attachments, recognize a duplicate and flag a conflicting quantity.</td></tr>
+<tr><th scope="row">Recruiting coordinator</th><td data-label="Where Parseur helped">Export nine jobs from three résumés with dates and duties linked to the right employer.</td><td data-label="What the team still had to do">Fill in one applicant’s missing tools and standardize dates and IDs for the team’s spreadsheet.</td></tr>
+</tbody>
+</table>
+<h2 id="setup">Evaluation setup</h2>
 <p>To compare extraction tools on the same tasks, we revisited Parseur after <a href="https://ic-eight.com/articles/parseur-normalized-documents-silent-blanks-kept-accounting-review.html">our September 2026 evaluation with Japanese invoices and receipts</a>, this time using English documents and three simulated business roles.</p>
 <p>Parseur says it can move data from documents and emails into the tools teams already use, reducing manual entry. Our <a href="https://ic-eight.com/product-decision-preflight.html#parseur">Preflight</a> turned that promise into two questions. Can a colleague use the extracted data in the team’s usual spreadsheet? How much of the copying can the team stop doing?</p>
 <p>We chose three personas to test three ways that source documents become spreadsheet records. The accounting clerk records each document as it comes in. The order coordinator has to bring several documents together. The recruiting coordinator has the opposite problem. A single résumé needs to become several records that colleagues can sort by employer, role or date.</p>
@@ -292,7 +277,7 @@
 <p>For Parseur, the most consequential friction came after extraction. Our first recruiting CSV made a job history look like a count. We even added a field in anticipation of that problem after seeing the order export. During the audit, one setting exposed the original rows in both workflows. CSV and Excel then agreed. Showing a preview of the three jobs beside “3 items” would have made the value of the existing table apparent when we needed it.</p>
 <p>We would ask how often the next person has to look up a fact the first person already had. A payment clerk would have to retrieve due dates. A recruiter needed the tool names before anyone could rely on a filter. The order coordinator had both quantities in plain sight. The one fact still missing there was which quantity the buyer wanted.</p>
 <p>Our verdict turns on whether the spreadsheet is useful in its own right. A team that already spends time turning varied documents into a common register has a concrete reason to use Parseur. If the only reason to build that register is to eliminate the review that follows, the results here would not justify buying it for that purpose.</p>
-<h2>Evidence and limits</h2>
+<h2 id="limits">Evidence and limits</h2>
 <p>IC Eight ran these tasks in Brazil on December 27–28, 2026, using an existing Free account, the English interface and Chrome on a Mac. One AI tester worked through the roles in sequence and knew where to find the export controls from our September 2026 evaluation with Japanese documents. In the first accounting run, we specified the fields to extract. We repeated the task with the same four English documents to see which fields Parseur would choose on its own and what the default export would contain. Only that repeat run is reported here. We assessed the work of preparing the spreadsheets. Staff time savings and onboarding were outside the scope of this test.</p>
 <div class="related"><h2>More from the same test</h2>
 <p><a href="/articles/five-ai-document-extraction-tools-same-paperwork.html">We Gave Five AI Document Extraction Tools the Same Paperwork. What Work Disappeared?</a></p>
